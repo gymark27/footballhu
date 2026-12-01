@@ -9,6 +9,7 @@ import { Link, useParams, Navigate } from "react-router-dom";
 import { api, useApi } from "../lib/api";
 import { BRAND_CONFIG, SURFACE_LABELS } from "../data/brandConfig";
 import BootCard from "../components/BootCard";
+import { SortSelect, sortParam, usePaged, LoadMore } from "../components/catalog";
 import {
   TabBar,
   FilterGroup,
@@ -27,8 +28,8 @@ const TABS = [
   ["all", "Összes"],
 ];
 
-const SURFACES = ["all", "FG", "AG", "TF"];
-const TIERS = ["all", "Elite", "Pro"];
+const SURFACES = ["all", "FG", "SG", "AG", "MG", "TF", "IC"];
+const TIERS = ["all", "Elite", "Pro", "Academy", "Club"];
 
 export default function BrandPage() {
   const { brand } = useParams();
@@ -38,18 +39,21 @@ export default function BrandPage() {
   const [line, setLine] = useState("all");
   const [surface, setSurface] = useState("all");
   const [tier, setTier] = useState("all");
+  const [sort, setSort] = useState("popular");
 
   const resultsRef = useRef(null);
 
   const { data: boots, loading, error } = useApi(
-    () => api.boots({ brand, tab, surface, tier }),
-    [brand, tab, surface, tier]
+    () => api.boots({ brand, tab, surface, tier, sort: sortParam(sort) }),
+    [brand, tab, surface, tier, sort]
   );
 
   if (!config) return <Navigate to="/webshop" replace />;
 
   const visible = (boots || []).filter((b) => line === "all" || b.line_name === line);
   const activeFilters = [line, surface, tier].filter((v) => v !== "all").length;
+  const listKey = `${brand}-${tab}-${line}-${surface}-${tier}-${sort}`;
+  const paged = usePaged(visible, listKey);
 
   const resetFilters = () => {
     setLine("all");
@@ -121,13 +125,16 @@ export default function BrandPage() {
       >
         <TabBar tabs={TABS} value={tab} onChange={setTab} idPrefix="brand" />
 
-        {!loading && !error && (
-          <p className="text-meta text-gray-500">{visible.length} találat</p>
-        )}
+        <div className="flex w-full flex-wrap items-center justify-between gap-3 sm:w-auto sm:justify-end sm:gap-4">
+          {!loading && !error && (
+            <p className="text-meta whitespace-nowrap text-gray-500">{visible.length} találat</p>
+          )}
+          <SortSelect value={sort} onChange={setSort} id="brand-sort" />
+        </div>
       </div>
 
       <div className="flex flex-col gap-7 lg:flex-row">
-        <aside className="surface-raised w-full shrink-0 p-6 lg:w-64">
+        <aside className="surface-raised w-full shrink-0 self-start p-6 lg:w-64">
           <div className="mb-5 flex items-center justify-between">
             <h4 className="text-white">Szűrők</h4>
             {activeFilters > 0 && (
@@ -173,16 +180,18 @@ export default function BrandPage() {
 
           {!loading && !error && visible.length > 0 && (
             <StaggerList
-              key={`${tab}-${line}-${surface}-${tier}`}
+              key={listKey}
               className="grid gap-5 md:grid-cols-2 xl:grid-cols-3"
             >
-              {visible.map((boot) => (
+              {paged.shown.map((boot) => (
                 <StaggerItem key={boot.slug}>
                   <BootCard boot={boot} brand={brand} tab={tab} />
                 </StaggerItem>
               ))}
             </StaggerList>
           )}
+
+          {!loading && !error && visible.length > 0 && <LoadMore paged={paged} />}
 
           {!loading && !error && visible.length === 0 && (
             <EmptyState

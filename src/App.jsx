@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { AuthProvider } from "./lib/auth";
 
 import Navbar from "./components/navbar";
+import Footer from "./components/footer";
 import Hero from "./components/hero";
 import BootsFinderTeaser from "./components/BootsFinder";
 import CommunitySection from "./components/CommunityFeed";
@@ -15,6 +16,13 @@ import BrandPage from "./pages/BrandPage";
 import BootDetail from "./pages/BootDetail";
 import AuthPage from "./pages/AuthPage";
 import ProfilePage from "./pages/ProfilePage";
+import AdminImportPage from "./pages/AdminImportPage";
+import { PrivacyPage, ImprintPage } from "./pages/LegalPages";
+import UsedMarketPage from "./pages/UsedMarketPage";
+import ListingDetailPage from "./pages/ListingDetailPage";
+import NewListingPage from "./pages/NewListingPage";
+import AdminModerationPage from "./pages/AdminModerationPage";
+import AdminClicksPage from "./pages/AdminClicksPage";
 
 // Oldalváltás animáció
 function PageTransition({ children }) {
@@ -52,12 +60,12 @@ function AboutPage() {
       <h1 className="mt-2 text-3xl font-semibold">FootballHu</h1>
       <p className="mt-4 text-sm leading-relaxed text-gray-300">
         A FootballHu célja, hogy egy helyen mutassa meg a futballcipők
-        kínálatát: partner webshopok árait hasonlítja össze, segít a
+        kínálatát: hazai webshopok árait hasonlítja össze, segít a
         választásban a BootsFinder ajánlórendszerrel, és teret ad a
         használt cipők közösségi adásvételének.
       </p>
       <p className="mt-4 text-sm leading-relaxed text-gray-400">
-        A vásárlás minden esetben a partner webshop oldalán történik –
+        A vásárlás minden esetben a webshop oldalán történik –
         a FootballHu nem árusít közvetlenül.
       </p>
     </section>
@@ -103,6 +111,8 @@ function App() {
           <Routes location={location} key={location.pathname}>
             <Route path="/" element={page(<HomePage />)} />
             <Route path="/rolunk" element={page(<AboutPage />)} />
+            <Route path="/adatvedelem" element={page(<PrivacyPage />)} />
+            <Route path="/impresszum" element={page(<ImprintPage />)} />
             <Route path="/bootsfinder" element={page(<BootsFinderPage />)} />
             <Route path="/webshop" element={page(<WebshopHome />)} />
 
@@ -110,14 +120,26 @@ function App() {
             <Route path="/webshop/:brand" element={page(<BrandPage />)} />
             <Route path="/webshop/:brand/:slug" element={page(<BootDetail />)} />
 
+            {/* Használtcipő-hirdetések */}
+            <Route path="/hasznalt" element={page(<UsedMarketPage />)} />
+            <Route path="/hasznalt/uj" element={page(<NewListingPage />)} />
+            <Route path="/hasznalt/:id" element={page(<ListingDetailPage />)} />
+
             {/* Felhasználói fiók */}
             <Route path="/belepes" element={page(<AuthPage mode="login" />)} />
             <Route path="/regisztracio" element={page(<AuthPage mode="register" />)} />
             <Route path="/profil" element={page(<ProfilePage />)} />
 
+            {/* Adminisztráció */}
+            <Route path="/admin/import" element={page(<AdminImportPage />)} />
+            <Route path="/admin/hirdetesek" element={page(<AdminModerationPage />)} />
+            <Route path="/admin/kattintasok" element={page(<AdminClicksPage />)} />
+
             <Route path="*" element={page(<NotFoundPage />)} />
           </Routes>
         </AnimatePresence>
+
+        <Footer />
       </div>
     </AuthProvider>
   );

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>FootballHuBot – adatgyűjtő</title>
+  <style>
+    :root { color-scheme: dark; --bg: #0a0a0a; --fg: #e5e7eb; --muted: #9ca3af; --accent: #a5b4fc; --line: rgba(255,255,255,.1); }
+    @media (prefers-color-scheme: light) { :root { color-scheme: light; --bg: #fafafa; --fg: #111827; --muted: #4b5563; --accent: #4338ca; --line: rgba(0,0,0,.1); } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+    h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 .5rem; }
+    h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+    p, li { color: var(--muted); }
+    strong { color: var(--fg); }
+    a { color: var(--accent); }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .92em; }
+    pre { background: rgba(127,127,127,.12); border: 1px solid var(--line); border-radius: .5rem; padding: .75rem 1rem; overflow-x: auto; color: var(--fg); }
+    .en { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1.5rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>FootballHuBot</h1>
+  <p>A <strong>FootballHu</strong> futballcipő-ár-összehasonlító oldal adatgyűjtője. Az oldal a győri
+    Széchenyi István Egyetem gazdaságinformatika szakos szakdolgozati projektje, jelenleg zárt
+    tesztidőszakban (nyilvánosan nem elérhető, a keresők nem indexelik).</p>
+
+  <h2>Mit gyűjt?</h2>
+  <ul>
+    <li>Csak futballcipők termékoldalait, és azokról csak tényadatot: terméknév, márka, ár,
+      készletinformáció, méret, vonalkód és a termékoldal címe – a beágyazott schema.org-adatból.</li>
+    <li>A termékkép <strong>címét</strong> (URL) feljegyzi; magát a képet nem tölti le és nem tárolja.
+      A zárt teszt alatt modellenként egy kép jelenik meg, a webshop szerveréről, a webshop
+      megnevezésével; nyilvános indulás előtt ehhez a webshop engedélyét kérjük.</li>
+    <li>A termékleírásból csak a kategória- és talpjelölést (például „Elite”, „FG”) olvassa ki, ha
+      a terméknévből hiányzik; a leírás szövegét nem tárolja. Értékelést és más szerzői tartalmat
+      <strong>nem</strong> gyűjt.</li>
+  </ul>
+
+  <h2>Hogyan?</h2>
+  <ul>
+    <li>Betartja a <code>robots.txt</code> tiltásait és a <code>Crawl-delay</code> értékét.</li>
+    <li>A kérések között legalább 2,5 másodpercet vár, egyszerre egy kérést küld, és a letöltött
+      oldalakat elmenti, hogy ugyanazt ne kérje le újra.</li>
+    <li>Kézzel indítják, nem folyamatosan fut.</li>
+    <li>Felhasználói ügynöke: <code>FootballHuBot/0.2 (+https://footballhu.com/bot.html; …)</code></li>
+  </ul>
+
+  <h2>Nem szeretném, hogy a webshopom adatai megjelenjenek</h2>
+  <p>Írjon az <a href="mailto:info@footballhu.com">info@footballhu.com</a> címre: a webshopot egy napon
+    belül elrejtjük, és a gyűjtést leállítjuk. A gyűjtés a <code>robots.txt</code> fájlban is tiltható:</p>
+<pre>User-agent: FootballHuBot
+Disallow: /</pre>
+  <p>Ha szívesen megjelenne az összehasonlításban, termékfeedes együttműködést is kínálunk.</p>
+
+  <div class="en" lang="en">
+    <h2>In English</h2>
+    <p>FootballHuBot collects football boot prices for a Hungarian university thesis project (price
+      comparison site, closed test phase, not indexed). It only reads product pages, keeps facts only
+      (name, price, availability, size, GTIN, URL – no descriptions or images), obeys robots.txt and
+      Crawl-delay, and waits at least 2.5 seconds between requests. To opt out, disallow
+      <code>FootballHuBot</code> in robots.txt or email <a href="mailto:info@footballhu.com">info@footballhu.com</a>.</p>
+  </div>
+</main>
+</body>
+</html>

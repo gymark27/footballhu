@@ -1,0 +1,958 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+<channel>
+<title>BootStore – termékfeed (minta)</title>
+<link>https://bootstore.example</link>
+<description>Mintafeed a FootballHu importálójának teszteléséhez. Kitalált webshop és adatok.</description>
+<item>
+  <g:id>BS-002-43</g:id>
+  <g:title>Nike Zoom Mercurial Vapor 16 Elite FG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-002-43</g:link>
+  <g:price>96490.00 HUF</g:price>
+  <g:sale_price>91490.00 HUF</g:sale_price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990002430002</g:gtin>
+  <g:size>43</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-002</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-002-40</g:id>
+  <g:title>Nike Zoom Mercurial Vapor 16 Elite FG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-002-40</g:link>
+  <g:price>96490.00 HUF</g:price>
+  <g:sale_price>91490.00 HUF</g:sale_price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990002400005</g:gtin>
+  <g:size>40</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-002</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-002-41</g:id>
+  <g:title>Nike Zoom Mercurial Vapor 16 Elite FG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-002-41</g:link>
+  <g:price>96490.00 HUF</g:price>
+  <g:sale_price>91490.00 HUF</g:sale_price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990002410004</g:gtin>
+  <g:size>41</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-002</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-001-42.5</g:id>
+  <g:title>Nike Phantom GX II Elite FG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-001-42.5</g:link>
+  <g:price>108890.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990001425009</g:gtin>
+  <g:size>42.5</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-001</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-001-43</g:id>
+  <g:title>Nike Phantom GX II Elite FG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-001-43</g:link>
+  <g:price>108890.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990001430003</g:gtin>
+  <g:size>43</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-001</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-001-44</g:id>
+  <g:title>Nike Phantom GX II Elite FG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-001-44</g:link>
+  <g:price>108890.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990001440002</g:gtin>
+  <g:size>44</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-001</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-003-40</g:id>
+  <g:title>Nike Tiempo Legend 10 Elite FG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-003-40</g:link>
+  <g:price>92590.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990003400004</g:gtin>
+  <g:size>40</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-003</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-003-43</g:id>
+  <g:title>Nike Tiempo Legend 10 Elite FG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-003-43</g:link>
+  <g:price>92590.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990003430001</g:gtin>
+  <g:size>43</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-003</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-003-44</g:id>
+  <g:title>Nike Tiempo Legend 10 Elite FG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-003-44</g:link>
+  <g:price>92590.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990003440000</g:gtin>
+  <g:size>44</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-003</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-004-40</g:id>
+  <g:title>Nike Phantom GX II Pro AG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-004-40</g:link>
+  <g:price>72190.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990004400003</g:gtin>
+  <g:size>40</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-004</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-004-42.5</g:id>
+  <g:title>Nike Phantom GX II Pro AG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-004-42.5</g:link>
+  <g:price>72190.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990004425006</g:gtin>
+  <g:size>42.5</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-004</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-004-44</g:id>
+  <g:title>Nike Phantom GX II Pro AG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-004-44</g:link>
+  <g:price>72190.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990004440009</g:gtin>
+  <g:size>44</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-004</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-005-42</g:id>
+  <g:title>adidas Predator Elite FG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-005-42</g:link>
+  <g:price>112590.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990005420000</g:gtin>
+  <g:size>42</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-005</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-005-41</g:id>
+  <g:title>adidas Predator Elite FG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-005-41</g:link>
+  <g:price>112590.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990005410001</g:gtin>
+  <g:size>41</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-005</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-005-42.5</g:id>
+  <g:title>adidas Predator Elite FG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-005-42.5</g:link>
+  <g:price>112590.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990005425005</g:gtin>
+  <g:size>42.5</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-005</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-006-42</g:id>
+  <g:title>adidas Predator Pro FG – Red/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-006-42</g:link>
+  <g:price>96790.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990006420009</g:gtin>
+  <g:size>42</g:size>
+  <g:color>Red/Black</g:color>
+  <g:item_group_id>BS-006</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-006-42.5</g:id>
+  <g:title>adidas Predator Pro FG – Red/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-006-42.5</g:link>
+  <g:price>96790.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990006425004</g:gtin>
+  <g:size>42.5</g:size>
+  <g:color>Red/Black</g:color>
+  <g:item_group_id>BS-006</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-006-40</g:id>
+  <g:title>adidas Predator Pro FG – Red/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-006-40</g:link>
+  <g:price>96790.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990006400001</g:gtin>
+  <g:size>40</g:size>
+  <g:color>Red/Black</g:color>
+  <g:item_group_id>BS-006</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-007-43</g:id>
+  <g:title>adidas X Crazyfast Elite FG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-007-43</g:link>
+  <g:price>116090.00 HUF</g:price>
+  <g:availability>out_of_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990007430007</g:gtin>
+  <g:size>43</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-007</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-007-44</g:id>
+  <g:title>adidas X Crazyfast Elite FG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-007-44</g:link>
+  <g:price>116090.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990007440006</g:gtin>
+  <g:size>44</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-007</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-007-42</g:id>
+  <g:title>adidas X Crazyfast Elite FG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-007-42</g:link>
+  <g:price>116090.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990007420008</g:gtin>
+  <g:size>42</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-007</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-008-44</g:id>
+  <g:title>adidas Copa Pure 2 Elite FG – Red/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-008-44</g:link>
+  <g:price>107390.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990008440005</g:gtin>
+  <g:size>44</g:size>
+  <g:color>Red/Black</g:color>
+  <g:item_group_id>BS-008</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-008-43</g:id>
+  <g:title>adidas Copa Pure 2 Elite FG – Red/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-008-43</g:link>
+  <g:price>107390.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990008430006</g:gtin>
+  <g:size>43</g:size>
+  <g:color>Red/Black</g:color>
+  <g:item_group_id>BS-008</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-008-42</g:id>
+  <g:title>adidas Copa Pure 2 Elite FG – Red/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-008-42</g:link>
+  <g:price>107390.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990008420007</g:gtin>
+  <g:size>42</g:size>
+  <g:color>Red/Black</g:color>
+  <g:item_group_id>BS-008</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-009-42</g:id>
+  <g:title>PUMA Ultra 5 Ultimate FG/AG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-009-42</g:link>
+  <g:price>105790.00 HUF</g:price>
+  <g:sale_price>100790.00 HUF</g:sale_price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990009420006</g:gtin>
+  <g:size>42</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-009</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-009-44</g:id>
+  <g:title>PUMA Ultra 5 Ultimate FG/AG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-009-44</g:link>
+  <g:price>105790.00 HUF</g:price>
+  <g:sale_price>100790.00 HUF</g:sale_price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990009440004</g:gtin>
+  <g:size>44</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-009</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-009-42.5</g:id>
+  <g:title>PUMA Ultra 5 Ultimate FG/AG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-009-42.5</g:link>
+  <g:price>105790.00 HUF</g:price>
+  <g:sale_price>100790.00 HUF</g:sale_price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990009425001</g:gtin>
+  <g:size>42.5</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-009</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-010-43</g:id>
+  <g:title>PUMA Ultra 5 Pro FG/AG – Volt/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-010-43</g:link>
+  <g:price>89990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990010430001</g:gtin>
+  <g:size>43</g:size>
+  <g:color>Volt/Black</g:color>
+  <g:item_group_id>BS-010</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-010-44</g:id>
+  <g:title>PUMA Ultra 5 Pro FG/AG – Volt/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-010-44</g:link>
+  <g:price>89990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990010440000</g:gtin>
+  <g:size>44</g:size>
+  <g:color>Volt/Black</g:color>
+  <g:item_group_id>BS-010</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-010-42.5</g:id>
+  <g:title>PUMA Ultra 5 Pro FG/AG – Volt/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-010-42.5</g:link>
+  <g:price>89990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990010425007</g:gtin>
+  <g:size>42.5</g:size>
+  <g:color>Volt/Black</g:color>
+  <g:item_group_id>BS-010</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-011-43</g:id>
+  <g:title>PUMA Future 7 Ultimate FG/AG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-011-43</g:link>
+  <g:price>111990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990011430000</g:gtin>
+  <g:size>43</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-011</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-011-42.5</g:id>
+  <g:title>PUMA Future 7 Ultimate FG/AG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-011-42.5</g:link>
+  <g:price>111990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990011425006</g:gtin>
+  <g:size>42.5</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-011</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-011-44</g:id>
+  <g:title>PUMA Future 7 Ultimate FG/AG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-011-44</g:link>
+  <g:price>111990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990011440009</g:gtin>
+  <g:size>44</g:size>
+  <g:color>Black/Gold</g:color>
+  <g:item_group_id>BS-011</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-012-42.5</g:id>
+  <g:title>PUMA King Ultimate FG/AG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-012-42.5</g:link>
+  <g:price>100890.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990012425005</g:gtin>
+  <g:size>42.5</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-012</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-012-43</g:id>
+  <g:title>PUMA King Ultimate FG/AG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-012-43</g:link>
+  <g:price>100890.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990012430009</g:gtin>
+  <g:size>43</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-012</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-012-44</g:id>
+  <g:title>PUMA King Ultimate FG/AG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-012-44</g:link>
+  <g:price>100890.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990012440008</g:gtin>
+  <g:size>44</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-012</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-013-39</g:id>
+  <g:title>Nike Mercurial Vapor 16 Academy FG/MG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-013-39</g:link>
+  <g:price>34290.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990013390005</g:gtin>
+  <g:size>39</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-013</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-013-43</g:id>
+  <g:title>Nike Mercurial Vapor 16 Academy FG/MG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-013-43</g:link>
+  <g:price>34290.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990013430008</g:gtin>
+  <g:size>43</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-013</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-013-40</g:id>
+  <g:title>Nike Mercurial Vapor 16 Academy FG/MG – Pink/Silver</g:title>
+  <g:link>https://bootstore.example/termek/bs-013-40</g:link>
+  <g:price>34290.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990013400001</g:gtin>
+  <g:size>40</g:size>
+  <g:color>Pink/Silver</g:color>
+  <g:item_group_id>BS-013</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-014-44</g:id>
+  <g:title>Nike Mercurial Vapor 16 Club TF – White/Blue</g:title>
+  <g:link>https://bootstore.example/termek/bs-014-44</g:link>
+  <g:price>22090.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990014440006</g:gtin>
+  <g:size>44</g:size>
+  <g:color>White/Blue</g:color>
+  <g:item_group_id>BS-014</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-014-43</g:id>
+  <g:title>Nike Mercurial Vapor 16 Club TF – White/Blue</g:title>
+  <g:link>https://bootstore.example/termek/bs-014-43</g:link>
+  <g:price>22090.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990014430007</g:gtin>
+  <g:size>43</g:size>
+  <g:color>White/Blue</g:color>
+  <g:item_group_id>BS-014</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-014-39</g:id>
+  <g:title>Nike Mercurial Vapor 16 Club TF – White/Blue</g:title>
+  <g:link>https://bootstore.example/termek/bs-014-39</g:link>
+  <g:price>22090.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990014390004</g:gtin>
+  <g:size>39</g:size>
+  <g:color>White/Blue</g:color>
+  <g:item_group_id>BS-014</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-018-42.5</g:id>
+  <g:title>Nike Zoom Mercurial Vapor 16 Pro AG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-018-42.5</g:link>
+  <g:price>64290.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990018425009</g:gtin>
+  <g:size>42.5</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-018</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-018-41</g:id>
+  <g:title>Nike Zoom Mercurial Vapor 16 Pro AG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-018-41</g:link>
+  <g:price>64290.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990018410005</g:gtin>
+  <g:size>41</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-018</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-018-44</g:id>
+  <g:title>Nike Zoom Mercurial Vapor 16 Pro AG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-018-44</g:link>
+  <g:price>64290.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:gtin>5990018440002</g:gtin>
+  <g:size>44</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-018</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-021-39</g:id>
+  <g:title>adidas X Crazyfast League FG – White/Blue</g:title>
+  <g:link>https://bootstore.example/termek/bs-021-39</g:link>
+  <g:price>38290.00 HUF</g:price>
+  <g:sale_price>33290.00 HUF</g:sale_price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990021390004</g:gtin>
+  <g:size>39</g:size>
+  <g:color>White/Blue</g:color>
+  <g:item_group_id>BS-021</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-021-44</g:id>
+  <g:title>adidas X Crazyfast League FG – White/Blue</g:title>
+  <g:link>https://bootstore.example/termek/bs-021-44</g:link>
+  <g:price>38290.00 HUF</g:price>
+  <g:sale_price>33290.00 HUF</g:sale_price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990021440006</g:gtin>
+  <g:size>44</g:size>
+  <g:color>White/Blue</g:color>
+  <g:item_group_id>BS-021</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-021-42</g:id>
+  <g:title>adidas X Crazyfast League FG – White/Blue</g:title>
+  <g:link>https://bootstore.example/termek/bs-021-42</g:link>
+  <g:price>38290.00 HUF</g:price>
+  <g:sale_price>33290.00 HUF</g:sale_price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:gtin>5990021420008</g:gtin>
+  <g:size>42</g:size>
+  <g:color>White/Blue</g:color>
+  <g:item_group_id>BS-021</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-025-43</g:id>
+  <g:title>PUMA Ultra 5 Match MG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-025-43</g:link>
+  <g:price>31290.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990025430003</g:gtin>
+  <g:size>43</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-025</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-025-41</g:id>
+  <g:title>PUMA Ultra 5 Match MG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-025-41</g:link>
+  <g:price>31290.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990025410005</g:gtin>
+  <g:size>41</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-025</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-025-45</g:id>
+  <g:title>PUMA Ultra 5 Match MG – Green/White</g:title>
+  <g:link>https://bootstore.example/termek/bs-025-45</g:link>
+  <g:price>31290.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990025450001</g:gtin>
+  <g:size>45</g:size>
+  <g:color>Green/White</g:color>
+  <g:item_group_id>BS-025</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-027-42</g:id>
+  <g:title>PUMA Future 7 Pro FG/AG – Volt/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-027-42</g:link>
+  <g:price>62590.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990027420002</g:gtin>
+  <g:size>42</g:size>
+  <g:color>Volt/Black</g:color>
+  <g:item_group_id>BS-027</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-027-43</g:id>
+  <g:title>PUMA Future 7 Pro FG/AG – Volt/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-027-43</g:link>
+  <g:price>62590.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990027430001</g:gtin>
+  <g:size>43</g:size>
+  <g:color>Volt/Black</g:color>
+  <g:item_group_id>BS-027</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-027-42.5</g:id>
+  <g:title>PUMA Future 7 Pro FG/AG – Volt/Black</g:title>
+  <g:link>https://bootstore.example/termek/bs-027-42.5</g:link>
+  <g:price>62590.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:gtin>5990027425007</g:gtin>
+  <g:size>42.5</g:size>
+  <g:color>Volt/Black</g:color>
+  <g:item_group_id>BS-027</g:item_group_id>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-H01</g:id>
+  <g:title>Nike Mercurial Superfly 10 Elite FG – Black/Gold</g:title>
+  <g:link>https://bootstore.example/termek/bs-h01</g:link>
+  <g:price>129990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:size>42</g:size>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-H02</g:id>
+  <g:title>Nike Mercurial Vapor 16 Elite SG-Pro AC</g:title>
+  <g:link>https://bootstore.example/termek/bs-h02</g:link>
+  <g:price>104990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:size>43</g:size>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-H03</g:id>
+  <g:title>adidas F50 Elite FG</g:title>
+  <g:link>https://bootstore.example/termek/bs-h03</g:link>
+  <g:price>109990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:size>42</g:size>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-H04</g:id>
+  <g:title>Nike Mercurial Vapor 16 Academy FG/MG Jr. gyerek focicipő</g:title>
+  <g:link>https://bootstore.example/termek/bs-h04</g:link>
+  <g:price>24990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:size>35</g:size>
+  <g:age_group>kids</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-H05</g:id>
+  <g:title>Nike Strike Crew zokni</g:title>
+  <g:link>https://bootstore.example/termek/bs-h05</g:link>
+  <g:price>4990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Zoknik</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-H06</g:id>
+  <g:title>Mercurial Vapor 16 Club TF</g:title>
+  <g:link>https://bootstore.example/termek/bs-h06</g:link>
+  <g:price>21490.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:size>42</g:size>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-H07</g:id>
+  <g:title>Nike Mercurual Vapor 16 Elite FG</g:title>
+  <g:link>https://bootstore.example/termek/bs-h07</g:link>
+  <g:price>99490.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:size>44</g:size>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-H08</g:id>
+  <g:title>Nike Phantom Luna II Elite FG</g:title>
+  <g:link>https://bootstore.example/termek/bs-h08</g:link>
+  <g:price>114990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:size>42</g:size>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-H09</g:id>
+  <g:title>PUMA ULTRA 5 MATCH FG/AG</g:title>
+  <g:link>https://bootstore.example/termek/bs-h09</g:link>
+  <g:price>31990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>PUMA</g:brand>
+  <g:size>42</g:size>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-H10</g:id>
+  <g:title>Nike Mercurial Vapor 16 Pro AG-Pro</g:title>
+  <g:link>https://bootstore.example/termek/bs-h10</g:link>
+  <g:price>63990.00 HUF</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>Nike</g:brand>
+  <g:size>42</g:size>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+<item>
+  <g:id>BS-H11</g:id>
+  <g:title>adidas Predator Elite FG</g:title>
+  <g:link>https://bootstore.example/termek/bs-h11</g:link>
+  <g:price>119.00 EUR</g:price>
+  <g:availability>in_stock</g:availability>
+  <g:brand>adidas</g:brand>
+  <g:size>42</g:size>
+  <g:age_group>adult</g:age_group>
+  <g:product_type>Sport &gt; Futball &gt; Focicipők</g:product_type>
+  <g:condition>new</g:condition>
+</item>
+</channel>
+</rss>

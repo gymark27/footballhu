@@ -1,0 +1,10 @@
+# Focivilág terméklinkek – soronként egy cím, a # utáni rész megjegyzés.
+#
+# A Focivilágnak nincs oldaltérképe, és a kategóriaoldal JavaScripttel tölti be a
+# termékeket, ezért a linkeket a saját böngésződből kell kimásolni:
+#   1. Nyisd meg: https://focivilag.hu/categories/focicipok
+#   2. Görgess le / kattints a „Több termék” gombra, amíg minden futballcipő betöltődik.
+#   3. F12 → Console, és illeszd be (egy sor):
+#      copy([...new Set([...document.querySelectorAll('a[href*="/products/"]')].map(a => a.href.split("?")[0]))].join("\n"))
+#   4. Illeszd be ide a vágólap tartalmát (Ctrl+V), mentsd el.
+# A gyűjtő ezeket a termékoldalakat a robots.txt szerint, lassan tölti le.

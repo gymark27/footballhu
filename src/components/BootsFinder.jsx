@@ -18,10 +18,11 @@ export default function BootsFinderTeaser() {
         </h2>
 
         <p className="mt-4 max-w-2xl text-sm text-gray-300 md:text-base">
-          Nem vagy biztos benne, melyik csuka illik hozzád? Pár kérdéssel
-          közelebb visszük a döntést – játékstílus, pályatípus, lábfej,
-          költségkeret alapján szűkítjük a lehetőségeket. Első körben ajánlást
-          adunk, a rendelés a partnerek oldalán történik.
+          Nem vagy biztos benne, melyik csuka illik hozzád? Hét rövid kérdés a
+          játékstílusodról, a pályáról, a lábfejedről, a kedvenc márkáidról és
+          a keretedről – a válaszaid alapján a katalógusból kiválasztjuk a hozzád illő
+          modelleket, a mesterséges intelligencia pedig sorba rendezi és
+          megindokolja őket. A vásárlás a webshopok oldalán történik.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-between gap-6">
@@ -32,7 +33,7 @@ export default function BootsFinderTeaser() {
           </Link>
 
           <p className="text-xs text-gray-400">
-            Beta verzió – a visszajelzések alapján finomítjuk.
+            Kb. 1 perc · MI-vel támogatott ajánlás · a visszajelzésed alapján finomítjuk
           </p>
         </div>
       </div>

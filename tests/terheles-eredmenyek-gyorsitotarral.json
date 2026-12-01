@@ -1,0 +1,439 @@
+{
+  "datum": "2026-11-08T19:23:27.479Z",
+  "base": "http://127.0.0.1:8787",
+  "modellek": 679,
+  "step_sec": 30,
+  "think_ms": 200,
+  "forgatokonyv": [
+    {
+      "suly": 30,
+      "keres": "GET /api/boots (lista)"
+    },
+    {
+      "suly": 15,
+      "keres": "GET /api/boots?… (szűrés)"
+    },
+    {
+      "suly": 5,
+      "keres": "GET /api/boots?size=42"
+    },
+    {
+      "suly": 5,
+      "keres": "GET /api/boots?tab=top"
+    },
+    {
+      "suly": 25,
+      "keres": "GET /api/boots/:slug (termékoldal)"
+    },
+    {
+      "suly": 8,
+      "keres": "GET /api/boots/:slug/price-history"
+    },
+    {
+      "suly": 7,
+      "keres": "GET /api/brands"
+    },
+    {
+      "suly": 5,
+      "keres": "POST /api/finder (BootsFinder)"
+    }
+  ],
+  "steps": [
+    {
+      "users": 1,
+      "seconds": 30.2,
+      "requests": 258,
+      "rps": 8.6,
+      "p50": 12,
+      "p90": 22,
+      "p95": 26.3,
+      "p99": 53.5,
+      "max": 70.5,
+      "errors": 0,
+      "error_rate": 0,
+      "s429": 0,
+      "s5xx": 0,
+      "neterr": 0,
+      "endpoints": {
+        "GET /api/boots (lista)": {
+          "n": 76,
+          "p50": 11.3,
+          "p95": 19.3,
+          "err": 0
+        },
+        "POST /api/finder (BootsFinder)": {
+          "n": 10,
+          "p50": 24.7,
+          "p95": 37.1,
+          "err": 0
+        },
+        "GET /api/boots/:slug (termékoldal)": {
+          "n": 70,
+          "p50": 19.7,
+          "p95": 26,
+          "err": 0
+        },
+        "GET /api/boots/:slug/price-history": {
+          "n": 22,
+          "p50": 11.7,
+          "p95": 15.8,
+          "err": 0
+        },
+        "GET /api/brands": {
+          "n": 15,
+          "p50": 7.7,
+          "p95": 70.5,
+          "err": 0
+        },
+        "GET /api/boots?… (szűrés)": {
+          "n": 36,
+          "p50": 8.7,
+          "p95": 18.1,
+          "err": 0
+        },
+        "GET /api/boots?tab=top": {
+          "n": 12,
+          "p50": 10.4,
+          "p95": 36.8,
+          "err": 0
+        },
+        "GET /api/boots?size=42": {
+          "n": 17,
+          "p50": 11.2,
+          "p95": 20,
+          "err": 0
+        }
+      }
+    },
+    {
+      "users": 5,
+      "seconds": 30.1,
+      "requests": 1318,
+      "rps": 43.8,
+      "p50": 12.2,
+      "p90": 23.3,
+      "p95": 27.5,
+      "p99": 43.3,
+      "max": 68.8,
+      "errors": 0,
+      "error_rate": 0,
+      "s429": 0,
+      "s5xx": 0,
+      "neterr": 0,
+      "endpoints": {
+        "GET /api/boots/:slug (termékoldal)": {
+          "n": 359,
+          "p50": 15.6,
+          "p95": 28.7,
+          "err": 0
+        },
+        "POST /api/finder (BootsFinder)": {
+          "n": 77,
+          "p50": 21.5,
+          "p95": 40.1,
+          "err": 0
+        },
+        "GET /api/boots/:slug/price-history": {
+          "n": 95,
+          "p50": 11.4,
+          "p95": 27.4,
+          "err": 0
+        },
+        "GET /api/boots (lista)": {
+          "n": 380,
+          "p50": 11.6,
+          "p95": 27.8,
+          "err": 0
+        },
+        "GET /api/boots?… (szűrés)": {
+          "n": 187,
+          "p50": 7.2,
+          "p95": 18.3,
+          "err": 0
+        },
+        "GET /api/boots?tab=top": {
+          "n": 52,
+          "p50": 9.6,
+          "p95": 26.2,
+          "err": 0
+        },
+        "GET /api/brands": {
+          "n": 95,
+          "p50": 6.8,
+          "p95": 20.5,
+          "err": 0
+        },
+        "GET /api/boots?size=42": {
+          "n": 73,
+          "p50": 11.3,
+          "p95": 25.9,
+          "err": 0
+        }
+      }
+    },
+    {
+      "users": 10,
+      "seconds": 30.1,
+      "requests": 2596,
+      "rps": 86.2,
+      "p50": 12.7,
+      "p90": 28.5,
+      "p95": 35.9,
+      "p99": 53.4,
+      "max": 97.6,
+      "errors": 0,
+      "error_rate": 0,
+      "s429": 0,
+      "s5xx": 0,
+      "neterr": 0,
+      "endpoints": {
+        "GET /api/brands": {
+          "n": 175,
+          "p50": 8.3,
+          "p95": 28.4,
+          "err": 0
+        },
+        "GET /api/boots?size=42": {
+          "n": 128,
+          "p50": 13.2,
+          "p95": 46.9,
+          "err": 0
+        },
+        "GET /api/boots (lista)": {
+          "n": 783,
+          "p50": 13.8,
+          "p95": 37.8,
+          "err": 0
+        },
+        "GET /api/boots/:slug (termékoldal)": {
+          "n": 697,
+          "p50": 12.9,
+          "p95": 35.2,
+          "err": 0
+        },
+        "GET /api/boots?tab=top": {
+          "n": 126,
+          "p50": 12.1,
+          "p95": 38.5,
+          "err": 0
+        },
+        "GET /api/boots?… (szűrés)": {
+          "n": 374,
+          "p50": 8.4,
+          "p95": 29.4,
+          "err": 0
+        },
+        "POST /api/finder (BootsFinder)": {
+          "n": 123,
+          "p50": 19.7,
+          "p95": 43.7,
+          "err": 0
+        },
+        "GET /api/boots/:slug/price-history": {
+          "n": 190,
+          "p50": 11.4,
+          "p95": 31.9,
+          "err": 0
+        }
+      }
+    },
+    {
+      "users": 25,
+      "seconds": 30.2,
+      "requests": 5388,
+      "rps": 178.5,
+      "p50": 32.1,
+      "p90": 76.3,
+      "p95": 96.3,
+      "p99": 165.9,
+      "max": 246.7,
+      "errors": 0,
+      "error_rate": 0,
+      "s429": 0,
+      "s5xx": 0,
+      "neterr": 0,
+      "endpoints": {
+        "GET /api/boots/:slug (termékoldal)": {
+          "n": 1360,
+          "p50": 27.8,
+          "p95": 88.4,
+          "err": 0
+        },
+        "GET /api/boots?tab=top": {
+          "n": 252,
+          "p50": 31.1,
+          "p95": 88,
+          "err": 0
+        },
+        "GET /api/boots/:slug/price-history": {
+          "n": 397,
+          "p50": 27.4,
+          "p95": 108.1,
+          "err": 0
+        },
+        "GET /api/boots?… (szűrés)": {
+          "n": 809,
+          "p50": 27.6,
+          "p95": 77.7,
+          "err": 0
+        },
+        "POST /api/finder (BootsFinder)": {
+          "n": 277,
+          "p50": 39.5,
+          "p95": 104.2,
+          "err": 0
+        },
+        "GET /api/boots (lista)": {
+          "n": 1651,
+          "p50": 39,
+          "p95": 104.8,
+          "err": 0
+        },
+        "GET /api/boots?size=42": {
+          "n": 264,
+          "p50": 38.3,
+          "p95": 101.9,
+          "err": 0
+        },
+        "GET /api/brands": {
+          "n": 378,
+          "p50": 25.7,
+          "p95": 77.5,
+          "err": 0
+        }
+      }
+    },
+    {
+      "users": 50,
+      "seconds": 30.3,
+      "requests": 7074,
+      "rps": 233.8,
+      "p50": 104.1,
+      "p90": 182.6,
+      "p95": 210.5,
+      "p99": 295.4,
+      "max": 413.8,
+      "errors": 0,
+      "error_rate": 0,
+      "s429": 0,
+      "s5xx": 0,
+      "neterr": 0,
+      "endpoints": {
+        "GET /api/boots (lista)": {
+          "n": 2148,
+          "p50": 121.5,
+          "p95": 229.9,
+          "err": 0
+        },
+        "GET /api/boots/:slug (termékoldal)": {
+          "n": 1837,
+          "p50": 94.2,
+          "p95": 187.5,
+          "err": 0
+        },
+        "GET /api/boots?… (szűrés)": {
+          "n": 1073,
+          "p50": 89.8,
+          "p95": 181.7,
+          "err": 0
+        },
+        "GET /api/brands": {
+          "n": 465,
+          "p50": 91.4,
+          "p95": 189.5,
+          "err": 0
+        },
+        "POST /api/finder (BootsFinder)": {
+          "n": 322,
+          "p50": 101.8,
+          "p95": 197.2,
+          "err": 0
+        },
+        "GET /api/boots?size=42": {
+          "n": 378,
+          "p50": 125.5,
+          "p95": 244.5,
+          "err": 0
+        },
+        "GET /api/boots?tab=top": {
+          "n": 322,
+          "p50": 105.6,
+          "p95": 211.8,
+          "err": 0
+        },
+        "GET /api/boots/:slug/price-history": {
+          "n": 529,
+          "p50": 92.6,
+          "p95": 184.2,
+          "err": 0
+        }
+      }
+    },
+    {
+      "users": 100,
+      "seconds": 30.3,
+      "requests": 8057,
+      "rps": 265.7,
+      "p50": 256,
+      "p90": 410.6,
+      "p95": 473.4,
+      "p99": 614.4,
+      "max": 902.7,
+      "errors": 0,
+      "error_rate": 0,
+      "s429": 0,
+      "s5xx": 0,
+      "neterr": 0,
+      "endpoints": {
+        "GET /api/boots/:slug (termékoldal)": {
+          "n": 2082,
+          "p50": 228,
+          "p95": 426.1,
+          "err": 0
+        },
+        "GET /api/boots?tab=top": {
+          "n": 398,
+          "p50": 258.9,
+          "p95": 469.5,
+          "err": 0
+        },
+        "GET /api/boots?size=42": {
+          "n": 402,
+          "p50": 309.7,
+          "p95": 534.9,
+          "err": 0
+        },
+        "GET /api/boots (lista)": {
+          "n": 2395,
+          "p50": 311.7,
+          "p95": 514.4,
+          "err": 0
+        },
+        "GET /api/brands": {
+          "n": 538,
+          "p50": 224.3,
+          "p95": 436.6,
+          "err": 0
+        },
+        "GET /api/boots?… (szűrés)": {
+          "n": 1177,
+          "p50": 224.2,
+          "p95": 425,
+          "err": 0
+        },
+        "GET /api/boots/:slug/price-history": {
+          "n": 676,
+          "p50": 223.8,
+          "p95": 430.7,
+          "err": 0
+        },
+        "POST /api/finder (BootsFinder)": {
+          "n": 389,
+          "p50": 223,
+          "p95": 403.5,
+          "err": 0
+        }
+      }
+    }
+  ]
+}

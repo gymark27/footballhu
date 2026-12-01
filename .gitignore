@@ -25,3 +25,11 @@ dist-ssr
 .wrangler
 .dev.vars
 dist
+# Webshop-gyűjtő: a letöltött adatok és a gyorsítótár nem kerülnek a tárolóba
+adatok/
+# Helyi tesztkörnyezet (hamis MI-kötés, csak a saját gépen)
+tests/eredmenyek.json
+tests/import-eredmenyek.json
+
+# Terheléses teszt: generált SQL és eredmények
+tests/.terheles/

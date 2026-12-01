@@ -4,11 +4,12 @@
 // ============================================================
 
 import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 
 import { api, useApi } from "../lib/api";
 import { SURFACE_LABELS } from "../data/brandConfig";
 import BootCard from "../components/BootCard";
+import { SortSelect, sortParam, usePaged, LoadMore } from "../components/catalog";
 import {
   TabBar,
   FilterGroup,
@@ -38,8 +39,8 @@ const TABS = [
 ];
 
 const BRANDS = ["all", "nike", "adidas", "puma"];
-const TIERS = ["all", "Elite", "Pro", "Academy"];
-const SURFACES = ["all", "FG", "AG", "TF"];
+const TIERS = ["all", "Elite", "Pro", "Academy", "Club"];
+const SURFACES = ["all", "FG", "SG", "AG", "MG", "TF", "IC"];
 const SIZES = ["all", "39", "40", "41", "42", "43", "44"];
 
 export default function WebshopHome() {
@@ -49,11 +50,22 @@ export default function WebshopHome() {
   const [surface, setSurface] = useState("all");
   const [size, setSize] = useState("all");
   const [filtersOpen, setFiltersOpen] = useState(false);
+  const [sort, setSort] = useState("popular");
 
+  // A felső sáv keresője ide navigál: /webshop?q=…
+  const [searchParams, setSearchParams] = useSearchParams();
+  const q = (searchParams.get("q") || "").trim();
+  const clearSearch = () => setSearchParams({});
+
+  // Keresésnél minden modell között keresünk (a fül nem szűkít)
   const { data: boots, loading, error } = useApi(
-    () => api.boots({ tab, brand, tier, surface, size }),
-    [tab, brand, tier, surface, size]
+    () => api.boots({ tab: q ? "all" : tab, brand, tier, surface, size, q, sort: sortParam(sort) }),
+    [tab, brand, tier, surface, size, q, sort]
   );
+
+  // Lapozás: egyszerre 24 kártya, a többi a „További modellek” gombbal
+  const listKey = `${q ? "q:" + q : tab}-${brand}-${tier}-${surface}-${size}-${sort}`;
+  const paged = usePaged(boots, listKey);
 
   const activeFilters = [brand, tier, surface, size].filter((v) => v !== "all").length;
 
@@ -71,8 +83,8 @@ export default function WebshopHome() {
         <div>
           <h1 className="text-white">Futballcipők</h1>
           <p className="prose-narrow mt-3 text-gray-400">
-            Partnerek árait hasonlítjuk össze. A vásárlás a partner oldalán
-            történik.
+            Hazai webshopok árait hasonlítjuk össze. A vásárlás a webshop
+            oldalán történik.
           </p>
         </div>
 
@@ -84,7 +96,8 @@ export default function WebshopHome() {
         </Link>
       </div>
 
-      {/* ---------- Márkák ---------- */}
+      {/* ---------- Márkák (keresésnél elrejtve, hogy a találatok legyenek elöl) ---------- */}
+      {!q && (
       <div className="scroll-x mb-16 flex gap-5 overflow-x-auto pb-2 md:grid md:grid-cols-3 md:overflow-visible">
         {BRAND_CARDS.map((card) => (
           <Link
@@ -106,15 +119,29 @@ export default function WebshopHome() {
           </Link>
         ))}
       </div>
+      )}
 
       {/* ---------- Válogatás ---------- */}
       <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
-        <TabBar tabs={TABS} value={tab} onChange={setTab} idPrefix="shop" />
+        {q ? (
+          <div className="flex flex-wrap items-center gap-3">
+            <p className="text-white">
+              Keresés: <span className="font-semibold">„{q}”</span>
+            </p>
+            <Button variant="ghost" onClick={clearSearch} className="px-0 py-0">
+              Keresés törlése
+            </Button>
+          </div>
+        ) : (
+          <TabBar tabs={TABS} value={tab} onChange={setTab} idPrefix="shop" />
+        )}
 
-        <div className="flex items-center gap-4">
+        <div className="flex w-full flex-wrap items-center justify-between gap-3 sm:w-auto sm:justify-end sm:gap-4">
           {!loading && !error && boots && (
-            <p className="text-meta text-gray-500">{boots.length} találat</p>
+            <p className="text-meta whitespace-nowrap text-gray-500">{boots.length} találat</p>
           )}
+
+          <SortSelect value={sort} onChange={setSort} id="shop-sort" />
 
           <Button
             variant="secondary"
@@ -128,8 +155,9 @@ export default function WebshopHome() {
 
       <div className="flex flex-col gap-7 lg:flex-row">
         {/* ---------- Szűrők ---------- */}
+        {/* self-start: a panel csak a tartalma magasságáig ér, nem a lista aljáig */}
         <aside
-          className={`surface-raised w-full shrink-0 p-6 lg:w-72 ${
+          className={`surface-raised w-full shrink-0 self-start p-6 lg:w-72 ${
             filtersOpen ? "block" : "hidden"
           } lg:block`}
         >
@@ -189,30 +217,39 @@ export default function WebshopHome() {
 
           {!loading && !error && boots.length > 0 && (
             <StaggerList
-              key={`${tab}-${brand}-${tier}-${surface}-${size}`}
+              key={listKey}
               className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3"
             >
-              {boots.map((boot) => (
+              {paged.shown.map((boot) => (
                 <StaggerItem key={boot.slug}>
-                  <BootCard boot={boot} tab={tab} />
+                  <BootCard boot={boot} tab={q ? "all" : tab} />
                 </StaggerItem>
               ))}
             </StaggerList>
           )}
 
+          {!loading && !error && boots.length > 0 && <LoadMore paged={paged} />}
+
           {!loading && !error && boots.length === 0 && (
             <EmptyState
-              title="Nincs találat"
+              title={q ? `Nincs találat erre: „${q}”` : "Nincs találat"}
               action={
-                activeFilters > 0 && (
-                  <Button variant="secondary" onClick={resetFilters}>
-                    Szűrők törlése
+                q ? (
+                  <Button variant="secondary" onClick={clearSearch}>
+                    Keresés törlése
                   </Button>
+                ) : (
+                  activeFilters > 0 && (
+                    <Button variant="secondary" onClick={resetFilters}>
+                      Szűrők törlése
+                    </Button>
+                  )
                 )
               }
             >
-              Próbálj meg lazítani egy feltételen – például a pályatípuson vagy
-              a méreten.
+              {q
+                ? "Próbálj rövidebb vagy más keresőszót, például csak a modellcsaládot (Mercurial, Predator, Future)."
+                : "Próbálj meg lazítani egy feltételen – például a pályatípuson vagy a méreten."}
             </EmptyState>
           )}
         </div>

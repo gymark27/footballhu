@@ -1,0 +1,4 @@
+# FootballHu – zárt tesztidőszak: az oldal még nem nyilvános,
+# ezért a keresők ne indexeljék. Élesítéskor ezt a tiltást törölni kell.
+User-agent: *
+Disallow: /

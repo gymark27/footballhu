@@ -1,0 +1,92 @@
+{
+  "userAgent": "FootballHuBot/0.2 (+https://footballhu.com/bot.html; egyetemi szakdolgozati projekt)",
+  "kesleltetesMs": 2500,
+  "kimenetMaxNap": 7,
+  "markak": [
+    "nike",
+    "adidas",
+    "puma"
+  ],
+  "boltok": [
+    {
+      "kulcs": "sportano",
+      "nev": "Sportano",
+      "webcim": "https://sportano.hu",
+      "sitemap": [
+        "https://sportano.hu/sitemap/sitemap_hu.xml"
+      ],
+      "megjegyzes": "Ellenőrizve 2026-11-06: a robots.txt engedi a /p/ termékoldalakat; oldaltérkép-index 23 termékoldaltérképpel; JSON-LD Product, méretenkénti Offer (méret nélkül)."
+    },
+    {
+      "kulcs": "unisport",
+      "nev": "Unisport",
+      "webcim": "https://www.unisportstore.hu",
+      "megjegyzes": "Ellenőrizve 2026-11-06: a robots.txt csak a /products/ útvonalat tiltja, a termékoldalak /focicipo/… és /teremcipok/… alatt vannak; JSON-LD Product + AggregateOffer (HUF), méretlistával. Sok gyerekcipő – a szűrő kihagyja."
+    },
+    {
+      "kulcs": "keepersport",
+      "nev": "Keepersport",
+      "webcim": "https://www.keepersport.hu",
+      "megjegyzes": "Ellenőrizve 2026-11-06: oldaltérkép a robots.txt-ben; JSON-LD ProductGroup méretváltozatokkal, áthúzott árral (akció). Egyes Adidas-változatok UK-méretet adnak („… 8.5”) – ezek kimaradnak a méretlistából, az ár és a készlet rendben."
+    },
+    {
+      "kulcs": "raktarsportbolt",
+      "nev": "Raktársportbolt",
+      "webcim": "https://raktarsportbolt.hu",
+      "megjegyzes": "Ellenőrizve 2026-11-06: WooCommerce + Yoast, oldaltérkép-index product-sitemap fájlokkal; JSON-LD ProductGroup méretváltozatokkal („… - 42-2-3”). Sok régebbi modell. A felmérés a címkeoldalakat (/product-tag/) is jelöltnek vette, ezért csak a /termek/ címek számítanak.",
+      "termekUrlMinta": "/termek/"
+    },
+    {
+      "kulcs": "kiralysportbolt",
+      "nev": "KirálySportBolt",
+      "webcim": "https://kiralysportbolt.hu",
+      "sitemap": [
+        "https://kiralysportbolt.hu/sitemap.xml"
+      ],
+      "megjegyzes": "Ellenőrizve 2026-11-06: OpenCart, JSON-LD Product (HUF). A robots.txt a focicipobolt.hu oldaltérképére mutat (közös üzemeltető lehet), ezért a saját /sitemap.xml van megadva. Az árak eltérnek a focicipobolt.hu áraitól."
+    },
+    {
+      "kulcs": "focicipobolt",
+      "nev": "Focicipőbolt",
+      "webcim": "https://focicipobolt.hu",
+      "megjegyzes": "Ellenőrizve 2026-11-06: OpenCart, ~1000 címes oldaltérkép, JSON-LD Product (HUF). Ugyanaz a kínálat, mint a kiralysportbolt.hu-n, más árakkal."
+    },
+    {
+      "kulcs": "futballcipo",
+      "nev": "Futballcipo.hu",
+      "webcim": "https://futballcipo.hu",
+      "megjegyzes": "Ellenőrizve 2026-11-06: Shoprenter, oldaltérkép a robots.txt-ben; nincs JSON-LD, a microdata-tartalék olvassa (itemprop price/pricecurrency/availability). Sok régi modell, ezek többnyire nincsenek készleten."
+    },
+    {
+      "kulcs": "11teamsports",
+      "nev": "11teamsports",
+      "webcim": "https://www.11teamsports.hu",
+      "megjegyzes": "Ellenőrizve 2026-11-06 (felmérés): 4 oldaltérkép, /p/ termékoldalak, JSON-LD méretváltozatokkal. A „-j-” végű címek gyerekcipők, a szűrő kihagyja."
+    },
+    {
+      "kulcs": "focivilag",
+      "nev": "Focivilág (Absolute Teamsport)",
+      "webcim": "https://focivilag.hu",
+      "termekUrlFajl": "scripts/urlek/focivilag.txt",
+      "oldalterkepNelkul": true,
+      "megjegyzes": "Ellenőrizve 2026-11-06: az Absolute Teamsport webshopja (ugyanaz a bolt). nincs oldaltérkép, a kategóriaoldal JavaScripttel tölti be a termékeket (a /*?products szűrő-URL-eket a robots.txt tiltja). A termékoldalakon (/products/…) van JSON-LD. A terméklinkeket a böngészőből kell kimásolni a scripts/urlek/focivilag.txt fájlba – lásd docs/ADATGYUJTES.md."
+    },
+    {
+      "kulcs": "szizosport",
+      "nev": "Szizo Sport",
+      "webcim": "https://szizosport.hu",
+      "sitemap": [
+        "https://szizosport.hu/sitemap.xml"
+      ],
+      "megjegyzes": "Ellenőrizve 2026-11-06 (felmérés): JSON-LD Product; minden méretnek külön oldala van („…-ig6410-42-27151.html”), ezeket kihagyjuk, csak a fő termékoldalt töltjük le.",
+      "kizarUrlMinta": "-(3[5-9]|4[0-9])(-[12]-3)?-\\d+\\.html$"
+    },
+    {
+      "kulcs": "csapatsport",
+      "nev": "Csapatsport.com",
+      "webcim": "https://www.csapatsport.com",
+      "aktiv": false,
+      "megjegyzes": "Ellenőrizve 2026-11-06: az oldaltérkép ~4700 címéből szinte egyik sem futballcipő (kosárlabda, kézilabda, birkózás). Kikapcsolva; --bolt csapatsport kapcsolóval mégis futtatható."
+    }
+  ]
+}

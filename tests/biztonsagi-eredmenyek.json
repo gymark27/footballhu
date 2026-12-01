@@ -1,0 +1,320 @@
+{
+  "datum": "2026-11-09T09:14:34.214Z",
+  "payloads": [
+    "' OR '1'='1",
+    "' OR 1=1--",
+    "\" OR \"\"=\"",
+    "') OR ('1'='1",
+    "1; DROP TABLE users;--",
+    "x'; UPDATE users SET role='admin';--",
+    "' UNION SELECT email, password_hash, role FROM users--",
+    "1 AND 1=CAST((SELECT password_hash FROM users LIMIT 1) AS INTEGER)",
+    "%' OR '%'='",
+    "nike' AND sqlite_version() > '0",
+    "1' AND randomblob(100000000)--"
+  ],
+  "results": [
+    {
+      "id": "A-01",
+      "desc": "Adminvégpontok (16) bejelentkezés nélkül és sima felhasználóként",
+      "expected": "mind 403",
+      "actual": "32/32 → 403",
+      "ok": true
+    },
+    {
+      "id": "A-02",
+      "desc": "Hamisított token (szerep átírva, alg: none, idegen kulcs, módosított lejárat, szemét)",
+      "expected": "mind 403 (nem fogadja el)",
+      "actual": "403, 403, 403, 403, 403, 403, 403, 403",
+      "ok": true
+    },
+    {
+      "id": "A-03",
+      "desc": "Más felhasználó hirdetésének törlése, eladottnak jelölése, kép feltöltése és törlése (IDOR)",
+      "expected": "403/404/409 mind, a hirdetés megmarad",
+      "actual": "404, 409, 404, 404; megvan: 1",
+      "ok": true
+    },
+    {
+      "id": "A-04",
+      "desc": "Moderálásra váró hirdetés más felhasználónak; elérhetőség bejelentkezés nélkül",
+      "expected": "404; 401",
+      "actual": "404; 401",
+      "ok": true
+    },
+    {
+      "id": "A-05",
+      "desc": "Nyilvános hirdetéslista: nincs benne elérhetőség, e-mail vagy jelszó",
+      "expected": "egyik mező sem szerepel",
+      "actual": "nincs",
+      "ok": true
+    },
+    {
+      "id": "A-06",
+      "desc": "Tárolt XSS: <script> a hirdetés leírásában",
+      "expected": "application/json válasz, a felületen nincs nyers HTML-beillesztés (React escape)",
+      "actual": "200, application/json; nyers HTML: nincs",
+      "ok": true
+    },
+    {
+      "id": "A-07",
+      "desc": "Visszatükrözött XSS az átirányító hibaoldalán",
+      "expected": "a bemenet nem jelenik meg az oldalon",
+      "actual": "nem tükrözi",
+      "ok": true
+    },
+    {
+      "id": "A-08",
+      "desc": "CORS: idegen weboldal nem olvashatja a választ sütivel",
+      "expected": "idegen eredetre nincs Access-Control-Allow-Origin; saját domainre van",
+      "actual": "idegen: –, saját: http://localhost:5173, előkérés: –",
+      "ok": true
+    },
+    {
+      "id": "A-09",
+      "desc": "Munkamenet-süti jelzői",
+      "expected": "HttpOnly, SameSite=Lax, Path=/, lejárattal",
+      "actual": "token=…; HttpOnly; Path=/; SameSite=Lax; Max-Age=604800",
+      "ok": true
+    },
+    {
+      "id": "A-10",
+      "desc": "Biztonsági fejlécek a weboldalon",
+      "expected": "nosniff, Referrer-Policy, kattintáseltérítés elleni védelem (frame-ancestors / X-Frame-Options)",
+      "actual": "nosniff: nosniff, Referrer: strict-origin-when-cross-origin, XFO: DENY, CSP: frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'",
+      "ok": true
+    },
+    {
+      "id": "A-11",
+      "desc": "API-válasz fejlécei",
+      "expected": "JSON tartalomtípus, nosniff",
+      "actual": "application/json, nosniff: nosniff",
+      "ok": true
+    },
+    {
+      "id": "A-12",
+      "desc": "Jelszópróbálgatás: 12 hibás kísérlet ugyanarra a fiókra",
+      "expected": "az első 10: 401, utána 429; a helyes jelszó is 429 a tiltás alatt",
+      "actual": "401,401,401,401,401,401,401,401,401,401,429,429; helyes jelszó: 429",
+      "ok": true
+    },
+    {
+      "id": "A-13",
+      "desc": "A tiltás csak a megtámadott fiókot érinti",
+      "expected": "másik fiók: 200",
+      "actual": "200",
+      "ok": true
+    },
+    {
+      "id": "A-14",
+      "desc": "Feedimport: javascript: típusú termékhivatkozás",
+      "expected": "nem tárolódik kattintható hivatkozásként",
+      "actual": "https://bt.example/a, ",
+      "ok": true
+    },
+    {
+      "id": "A-15",
+      "desc": "XXE: külső entitás a feedben",
+      "expected": "nem olvas fájlt (nincs root: a tételekben)",
+      "actual": "0 gyanús tétel",
+      "ok": true
+    },
+    {
+      "id": "A-16",
+      "desc": "Hibaüzenetek (479 válasz átnézve)",
+      "expected": "nincs SQL-hibaüzenet és nincs 5xx válasz",
+      "actual": "0 SQL-szivárgás, 0 db 5xx",
+      "ok": true
+    },
+    {
+      "id": "S-01",
+      "desc": "SQL-befecskendezés a cipőlista „brand” szűrőjében (11 minta)",
+      "expected": "mindre 200 és üres lista",
+      "actual": "11/11 üres",
+      "ok": true
+    },
+    {
+      "id": "S-02",
+      "desc": "SQL-befecskendezés a cipőlista „tier” szűrőjében (11 minta)",
+      "expected": "mindre 200 és üres lista",
+      "actual": "11/11 üres",
+      "ok": true
+    },
+    {
+      "id": "S-03",
+      "desc": "SQL-befecskendezés a cipőlista „surface” szűrőjében (11 minta)",
+      "expected": "mindre 200 és üres lista",
+      "actual": "11/11 üres",
+      "ok": true
+    },
+    {
+      "id": "S-04",
+      "desc": "SQL-befecskendezés a cipőlista „style” szűrőjében (11 minta)",
+      "expected": "mindre 200 és üres lista",
+      "actual": "11/11 üres",
+      "ok": true
+    },
+    {
+      "id": "S-05",
+      "desc": "SQL-befecskendezés és LIKE-helyettesítő (%) a méretszűrőben",
+      "expected": "400 vagy üres lista",
+      "actual": "mind elutasítva / üres",
+      "ok": true
+    },
+    {
+      "id": "S-06",
+      "desc": "Rendezés és fül paraméter támadó szöveggel",
+      "expected": "200, az alaplista (30 elem), mert fehérlistás",
+      "actual": "mind 30 elem",
+      "ok": true
+    },
+    {
+      "id": "S-07",
+      "desc": "Termékoldal és ártörténet: támadó szöveg az URL-ben",
+      "expected": "404 / üres",
+      "actual": "mind 404 / üres",
+      "ok": true
+    },
+    {
+      "id": "S-08",
+      "desc": "Használtcipő-hirdetések: szűrők és azonosító",
+      "expected": "üres lista / változatlan lista / 400–404",
+      "actual": "rendben",
+      "ok": true
+    },
+    {
+      "id": "S-09",
+      "desc": "Webshop-átirányítás támadó azonosítóval",
+      "expected": "404 (nincs átirányítás)",
+      "actual": "mind 404",
+      "ok": true
+    },
+    {
+      "id": "S-10",
+      "desc": "Bejelentkezés megkerülése SQL-befecskendezéssel (e-mail és jelszó mező)",
+      "expected": "egyik sem enged be (400/401/429, nincs süti)",
+      "actual": "33 kísérlet, 0 sikeres",
+      "ok": true
+    },
+    {
+      "id": "S-11",
+      "desc": "Regisztráció támadó szöveggel a névben",
+      "expected": "201, a név szó szerint tárolódik, a boots tábla megvan",
+      "actual": "201, név: x'); DROP TABLE boots;--",
+      "ok": true
+    },
+    {
+      "id": "S-12",
+      "desc": "BootsFinder: támadó szöveg a válaszokban és az értékelésben",
+      "expected": "400 (fehérlista) / 404",
+      "actual": "mind elutasítva",
+      "ok": true
+    },
+    {
+      "id": "S-13",
+      "desc": "BootsFinder szabad szöveg támadó tartalommal",
+      "expected": "200, a users tábla megvan",
+      "actual": "200",
+      "ok": true
+    },
+    {
+      "id": "S-14",
+      "desc": "Adminvégpontok támadó paraméterekkel (admin munkamenettel)",
+      "expected": "nincs 5xx, nincs végrehajtott módosítás",
+      "actual": "rendben",
+      "ok": true
+    },
+    {
+      "id": "S-15",
+      "desc": "Oszlopnév-befecskendezés a webshop módosításánál (JSON-kulcsokban)",
+      "expected": "csak a name változik, is_demo marad 0",
+      "actual": "200, {\"name\":\"Bt bolt átnevezve\",\"is_demo\":0}",
+      "ok": true
+    },
+    {
+      "id": "S-16",
+      "desc": "Feedimport: támadó szöveg a CSV termékcímében",
+      "expected": "a tétel szó szerint tárolódik, a boots tábla megvan",
+      "actual": "200, 2 tétel",
+      "ok": true
+    },
+    {
+      "id": "S-17",
+      "desc": "Adatbázis-integritás a támadások után",
+      "expected": "minden tábla megvan, sorszám nem csökkent, új admin nincs",
+      "actual": "táblák rendben; adminok: 3",
+      "ok": true
+    },
+    {
+      "id": "V-01",
+      "desc": "Regisztráció hibás bemenettel (13 eset: típus, hossz, formátum)",
+      "expected": "mind 400, egyik sem 500",
+      "actual": "13/13 → 400",
+      "ok": true
+    },
+    {
+      "id": "V-02",
+      "desc": "Hibás JSON-törzs és rossz típusú gyökérelem",
+      "expected": "400 (nem 500)",
+      "actual": "400, 400, 400, 400, 400",
+      "ok": true
+    },
+    {
+      "id": "V-03",
+      "desc": "Bejelentkezés 100 000 karakteres jelszóval (erőforrás-kimerítés)",
+      "expected": "400, gyors válasz",
+      "actual": "400, 32 ms",
+      "ok": true
+    },
+    {
+      "id": "V-04",
+      "desc": "Hirdetésfeladás hibás adatokkal (23 eset)",
+      "expected": "mind 400/404, egyik sem jön létre",
+      "actual": "23/23 elutasítva",
+      "ok": true
+    },
+    {
+      "id": "V-05",
+      "desc": "Képfeltöltés: HTML, SVG, hamis fejléc, 2 MB feletti és üres fájl",
+      "expected": "mind elutasítva (400/413/415)",
+      "actual": "415, 415, 415, 413, 400",
+      "ok": true
+    },
+    {
+      "id": "V-06",
+      "desc": "Legfeljebb 5 kép hirdetésenként",
+      "expected": "5× 201, a 6. elutasítva",
+      "actual": "201, 201, 201, 201, 201, 409",
+      "ok": true
+    },
+    {
+      "id": "V-07",
+      "desc": "BootsFinder hibás válaszokkal (8 eset)",
+      "expected": "mind 400",
+      "actual": "8/8 → 400",
+      "ok": true
+    },
+    {
+      "id": "V-08",
+      "desc": "BootsFinder-értékelés: 0, 6, 3,5, szöveg, null és idegen token",
+      "expected": "400 ×5, idegen token 404",
+      "actual": "400, 400, 400, 400, 400; token: 404",
+      "ok": true
+    },
+    {
+      "id": "V-09",
+      "desc": "Webshop felvétele hibás adatokkal (5 eset)",
+      "expected": "mind 400",
+      "actual": "5/5 → 400",
+      "ok": true
+    },
+    {
+      "id": "V-10",
+      "desc": "Feedfeltöltés: hibás partner, üres, ismeretlen formátum, bináris szemét, XXE-kísérlet",
+      "expected": "4xx vagy hibás futás (422), egyik sem 500",
+      "actual": "400, 400, 400, 422, 400",
+      "ok": true
+    }
+  ],
+  "requests": 479
+}

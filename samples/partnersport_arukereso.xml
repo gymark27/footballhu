@@ -1,0 +1,644 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Products>
+  <Product>
+    <Identifier>PS00141</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE PHANTOM GX II ELITE FG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps00141</Product_url>
+    <Price>110490</Price>
+    <Net_price>87000</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990001410005</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>41</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>sárga/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS00145</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE PHANTOM GX II ELITE FG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps00145</Product_url>
+    <Price>110490</Price>
+    <Net_price>87000</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990001450001</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>45</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>sárga/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS00244</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE MERCURIAL VAPOR 16 ELITE FG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps00244</Product_url>
+    <Price>97290</Price>
+    <Net_price>76606</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990002440001</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>44</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>fekete/arany</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS00243</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE MERCURIAL VAPOR 16 ELITE FG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps00243</Product_url>
+    <Price>97290</Price>
+    <Net_price>76606</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990002430002</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>43</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>fekete/arany</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS00542</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS PREDATOR ELITE FG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps00542</Product_url>
+    <Price>118890</Price>
+    <Net_price>93614</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990005420000</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>42</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>sárga/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS00541</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS PREDATOR ELITE FG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps00541</Product_url>
+    <Price>118890</Price>
+    <Net_price>93614</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990005410001</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>41</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>sárga/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS00642</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS PREDATOR PRO FG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps00642</Product_url>
+    <Price>99090</Price>
+    <Net_price>78024</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990006420009</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>42</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>fehér/kék</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS00645</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS PREDATOR PRO FG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps00645</Product_url>
+    <Price>99090</Price>
+    <Net_price>78024</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990006450006</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>45</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>fehér/kék</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS00942</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA ULTRA 5 ULTIMATE FG/AG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps00942</Product_url>
+    <Price>108290</Price>
+    <Net_price>85268</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990009420006</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>42</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>rózsaszín/ezüst</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS00945</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA ULTRA 5 ULTIMATE FG/AG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps00945</Product_url>
+    <Price>108290</Price>
+    <Net_price>85268</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990009450003</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>45</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>rózsaszín/ezüst</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS01239</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA KING ULTIMATE FG/AG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps01239</Product_url>
+    <Price>107390</Price>
+    <Net_price>84559</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990012390006</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>39</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>rózsaszín/ezüst</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS01241</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA KING ULTIMATE FG/AG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps01241</Product_url>
+    <Price>107390</Price>
+    <Net_price>84559</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990012410001</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>41</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>rózsaszín/ezüst</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS01545</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE PHANTOM GX II ACADEMY TF kispályás cipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps01545</Product_url>
+    <Price>34190</Price>
+    <Net_price>26921</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990015450004</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>45</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>piros/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS01539</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE PHANTOM GX II ACADEMY TF kispályás cipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps01539</Product_url>
+    <Price>34190</Price>
+    <Net_price>26921</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990015390003</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>39</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>piros/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS01645</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE TIEMPO LEGEND 10 ACADEMY AG műfüves focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps01645</Product_url>
+    <Price>37890</Price>
+    <Net_price>29835</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990016450003</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>45</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>sárga/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS01643</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE TIEMPO LEGEND 10 ACADEMY AG műfüves focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps01643</Product_url>
+    <Price>37890</Price>
+    <Net_price>29835</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990016430005</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>43</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>sárga/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS01740</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE TIEMPO LEGEND 10 CLUB IC teremcipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps01740</Product_url>
+    <Price>20090</Price>
+    <Net_price>15819</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990017400007</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>40</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>piros/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS01742</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE TIEMPO LEGEND 10 CLUB IC teremcipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps01742</Product_url>
+    <Price>20090</Price>
+    <Net_price>15819</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990017420005</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>42</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>piros/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS01939</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS PREDATOR LEAGUE MG focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps01939</Product_url>
+    <Price>37290</Price>
+    <Net_price>29362</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990019390009</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>39</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>zöld/fehér</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS01944</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS PREDATOR LEAGUE MG focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps01944</Product_url>
+    <Price>37290</Price>
+    <Net_price>29362</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990019440001</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>44</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>zöld/fehér</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02041</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS PREDATOR CLUB TF kispályás cipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02041</Product_url>
+    <Price>23990</Price>
+    <Net_price>18890</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990020410000</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>41</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>piros/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02039</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS PREDATOR CLUB TF kispályás cipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02039</Product_url>
+    <Price>23990</Price>
+    <Net_price>18890</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990020390005</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>39</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>piros/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02242</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS PREDATOR ELITE SG fémstoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02242</Product_url>
+    <Price>123590</Price>
+    <Net_price>97315</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990022420007</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>42</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>fehér/kék</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02240</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS PREDATOR ELITE SG fémstoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02240</Product_url>
+    <Price>123590</Price>
+    <Net_price>97315</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990022400009</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>40</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>fehér/kék</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02339</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS COPA PURE 2 LEAGUE TF kispályás cipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02339</Product_url>
+    <Price>36490</Price>
+    <Net_price>28732</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990023390002</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>39</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>sárga/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02345</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS COPA PURE 2 LEAGUE TF kispályás cipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02345</Product_url>
+    <Price>36490</Price>
+    <Net_price>28732</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990023450003</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>45</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>sárga/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02445</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS COPA PURE 2 LEAGUE IN teremcipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02445</Product_url>
+    <Price>33490</Price>
+    <Net_price>26370</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990024450002</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>45</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>sárga/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02439</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS COPA PURE 2 LEAGUE IN teremcipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02439</Product_url>
+    <Price>33490</Price>
+    <Net_price>26370</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990024390001</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>39</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>sárga/fekete</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02640</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA ULTRA 5 PLAY TT kispályás cipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02640</Product_url>
+    <Price>19590</Price>
+    <Net_price>15425</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990026400005</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>40</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>rózsaszín/ezüst</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02639</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA ULTRA 5 PLAY TT kispályás cipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02639</Product_url>
+    <Price>19590</Price>
+    <Net_price>15425</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990026390009</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>39</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>rózsaszín/ezüst</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02843</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA FUTURE 7 MATCH TT kispályás cipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02843</Product_url>
+    <Price>31090</Price>
+    <Net_price>24480</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990028430000</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>43</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>rózsaszín/ezüst</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02841</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA FUTURE 7 MATCH TT kispályás cipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02841</Product_url>
+    <Price>31090</Price>
+    <Net_price>24480</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990028410002</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>41</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>rózsaszín/ezüst</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02941</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA KING MATCH IT teremcipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02941</Product_url>
+    <Price>30890</Price>
+    <Net_price>24323</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990029410001</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>41</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>zöld/fehér</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS02940</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA KING MATCH IT teremcipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps02940</Product_url>
+    <Price>30890</Price>
+    <Net_price>24323</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990029400002</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>40</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>zöld/fehér</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS03043</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA KING PRO FG/AG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps03043</Product_url>
+    <Price>59690</Price>
+    <Net_price>47000</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990030430005</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>43</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>fekete/arany</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PS03045</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA KING PRO FG/AG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/ps03045</Product_url>
+    <Price>59690</Price>
+    <Net_price>47000</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990030450003</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>45</Attribute_value></Attribute>
+      <Attribute><Attribute_name>Szín</Attribute_name><Attribute_value>fekete/arany</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PSH01</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE VAPOR 16 ELT FG</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/psh01</Product_url>
+    <Price>98990</Price>
+    <Net_price>77945</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <EAN_code>5990002430002</EAN_code>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>43</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PSH02</Identifier>
+    <Manufacturer>Puma</Manufacturer>
+    <Name>PUMA KING MATCH TT kispályás cipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/psh02</Product_url>
+    <Price>27990</Price>
+    <Net_price>22039</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>42</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+  <Product>
+    <Identifier>PSH03</Identifier>
+    <Manufacturer>Adidas</Manufacturer>
+    <Name>ADIDAS TIRO LEAGUE LABDA</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Labdák</Category>
+    <Product_url>https://partnersport.example/p/psh03</Product_url>
+    <Price>9990</Price>
+    <Net_price>7866</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+  </Product>
+  <Product>
+    <Identifier>PSH04</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE ACADEMY SÍPCSONTVÉDŐ</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Védőfelszerelés</Category>
+    <Product_url>https://partnersport.example/p/psh04</Product_url>
+    <Price>5990</Price>
+    <Net_price>4717</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+  </Product>
+  <Product>
+    <Identifier>PSH05</Identifier>
+    <Manufacturer>Nike</Manufacturer>
+    <Name>NIKE PHANTOM 6 ELITE FG stoplis focicipő</Name>
+    <Category>Sport &gt; Labdarúgás &gt; Focicipő</Category>
+    <Product_url>https://partnersport.example/p/psh05</Product_url>
+    <Price>112990</Price>
+    <Net_price>88969</Net_price>
+    <Delivery_Time>2</Delivery_Time>
+    <Delivery_Cost>1490</Delivery_Cost>
+    <Attributes>
+      <Attribute><Attribute_name>Méret</Attribute_name><Attribute_value>43</Attribute_value></Attribute>
+    </Attributes>
+  </Product>
+</Products>

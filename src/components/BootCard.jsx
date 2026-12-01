@@ -6,7 +6,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-import { Price, Badge } from "./ui";
+import { Price, Badge, ShopImage } from "./ui";
 import { SURFACE_LABELS } from "../data/brandConfig";
 
 export default function BootCard({ boot, brand, tab }) {
@@ -23,6 +23,12 @@ export default function BootCard({ boot, brand, tab }) {
 
   return (
     <article className="surface-base card-interactive group flex h-full flex-col p-5">
+      {boot.shop_image && (
+        <div className="mb-4">
+          <ShopImage image={boot.shop_image} alt={`${boot.brand_name} ${boot.name}`} />
+        </div>
+      )}
+
       {/* Hovatartozás és jelölés */}
       <div className="mb-3 flex items-start justify-between gap-2">
         <p className="text-meta text-gray-500">
@@ -56,12 +62,12 @@ export default function BootCard({ boot, brand, tab }) {
               <span className="text-meta pb-1 text-gray-500">legkedvezőbb</span>
             </div>
             <p className="text-meta mt-2 text-gray-500">
-              {boot.partner_count} partner kínálatában
+              {boot.partner_count} webshop kínálatában
             </p>
           </div>
         ) : (
           <p className="surface-quiet px-4 py-3.5 text-meta text-gray-500">
-            Jelenleg nincs partnerajánlat
+            Jelenleg nincs webshopajánlat
           </p>
         )}
 

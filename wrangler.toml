@@ -1,11 +1,24 @@
-name = "footballhu"
+name = "footballhu-demo"
 main = "worker/index.js"
 compatibility_date = "2025-01-01"
 
+# Saját domain: a deploy köti a Workerhez (a DNS-rekordot a Cloudflare hozza létre).
+# A zárt tesztidőszakban Cloudflare Access védi (lásd docs/ADATGYUJTES.md).
+routes = [
+  { pattern = "footballhu.com", custom_domain = true },
+  { pattern = "www.footballhu.com", custom_domain = true },
+]
+# A workers.dev cím és az előnézeti címek kikapcsolva: az oldal csak a saját
+# domainen érhető el (Cloudflare Access mögött). Wrangler ezt routes mellett
+# alapból is így teszi, itt csak kimondjuk, hogy ne figyelmeztessen.
+workers_dev = false
+preview_urls = false
+
 # A Vite build kimenete - ezt szolgalja ki statikusan a Worker
-#[assets]
-#directory = "./dist"
-#not_found_handling = "single-page-application"
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
 
 # ---- D1 adatbazis ----
 # A database_id-t a "wrangler d1 create footballhu-db" parancs adja vissza,
@@ -22,5 +35,27 @@ migrations_dir = "migrations"
 # bucket_name = "footballhu-images"
 
 # ---- Utemezett feed-import (kesobb) ----
-# [triggers]
-# crons = ["0 */6 * * *"]
+[triggers]
+crons = ["0 */6 * * *"]
+
+[ai]
+binding = "AI"
+
+[vars]
+# K2 felmérés idejére összehasonlító mód (kitöltésenként véletlenszerűen MI vagy szabályalapú);
+# a felmérés után állítsd vissza "ai"-ra.
+FINDER_MODE = "ab"
+# Webshopképek a zárt bemutatón (modellenként egy, a webshop szerveréről,
+# forrásmegjelöléssel). Nyilvános indulás előtt a webshopok engedélye kell,
+# vagy "0"-ra kell állítani.
+SHOW_SHOP_IMAGES = "1"
+# Csak az a modell látszik a listákban, amelyikhez van aktív webshopajánlat
+# (amit az automatikus rendezés nem tudott eldönteni, az így kimarad)
+HIDE_EMPTY_BOOTS = "1"
+# A nyilvános termékadatok (modellista, márkák, termékoldal, ártörténet) ennyi
+# másodpercig a Cloudflare gyorsítótárából jönnek (skálázhatóság); "0" kikapcsolja.
+API_CACHE_SEC = "300"
+
+[[kv_namespaces]]
+binding = "IMAGES"
+id = "651d0a9bac1c48639c58436aa6a599b7"

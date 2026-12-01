@@ -6,6 +6,7 @@
 import React, { useState, useEffect } from "react";
 import { Link, Navigate } from "react-router-dom";
 import { useAuth } from "../lib/auth";
+import { api, listingImageUrl } from "../lib/api";
 
 const STATUS_LABELS = {
   pending:  { text: "Moderálásra vár", cls: "bg-amber-500/20 text-amber-200" },
@@ -40,6 +41,14 @@ export default function ProfilePage() {
     load();
   };
 
+  const handleSold = async (id) => {
+    try {
+      await api.markSold(id);
+    } finally {
+      load();
+    }
+  };
+
   if (authLoading) {
     return <Shell><p className="text-sm text-gray-400">Betöltés…</p></Shell>;
   }
@@ -54,9 +63,20 @@ export default function ProfilePage() {
           <h1 className="mt-2 text-3xl font-semibold">{user.name}</h1>
           <p className="mt-1 text-sm text-gray-400">{user.email}</p>
           {user.role === "admin" && (
-            <span className="mt-2 inline-block rounded-full bg-indigo-500/20 px-3 py-1 text-[11px] font-semibold text-indigo-200">
-              Adminisztrátor
-            </span>
+            <div className="mt-2 flex flex-wrap items-center gap-3">
+              <span className="inline-block rounded-full bg-indigo-500/20 px-3 py-1 text-[11px] font-semibold text-indigo-200">
+                Adminisztrátor
+              </span>
+              <Link to="/admin/hirdetesek" className="text-xs font-semibold text-indigo-300 hover:text-indigo-200">
+                Hirdetések moderálása →
+              </Link>
+              <Link to="/admin/import" className="text-xs font-semibold text-indigo-300 hover:text-indigo-200">
+                Webshopok és termékimport →
+              </Link>
+              <Link to="/admin/kattintasok" className="text-xs font-semibold text-indigo-300 hover:text-indigo-200">
+                Kattintások →
+              </Link>
+            </div>
           )}
         </div>
 
@@ -68,13 +88,21 @@ export default function ProfilePage() {
         </button>
       </div>
 
-      <h2 className="mb-4 text-lg font-semibold">Hirdetéseim</h2>
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <h2 className="text-lg font-semibold">Hirdetéseim</h2>
+        <Link
+          to="/hasznalt/uj"
+          className="rounded-full bg-indigo-500 px-4 py-2 text-xs font-semibold text-white transition hover:bg-indigo-400"
+        >
+          Új hirdetés
+        </Link>
+      </div>
 
       {loading && <p className="text-sm text-gray-400">Betöltés…</p>}
 
       {!loading && listings.length === 0 && (
         <div className="rounded-2xl border border-white/10 bg-black/50 p-6 text-sm text-gray-300">
-          Még nincs hirdetésed. Egy modell oldalán tudsz feladni egyet.
+          Még nincs hirdetésed. Az „Új hirdetés” gombbal vagy egy modell oldaláról tudsz feladni egyet.
         </div>
       )}
 
@@ -88,9 +116,12 @@ export default function ProfilePage() {
               className="rounded-2xl border border-white/10 bg-black/50 p-4"
             >
               <div className="flex flex-wrap items-start justify-between gap-3">
-                <div>
+                <div className="h-14 w-14 shrink-0 overflow-hidden rounded-lg bg-white/5">
+                  {l.image_id && <img src={listingImageUrl(l.image_id)} alt="" className="h-full w-full object-cover" />}
+                </div>
+                <div className="min-w-0 flex-1">
                   <Link
-                    to={`/webshop/${l.brand_slug}/${l.boot_slug}`}
+                    to={`/hasznalt/${l.id}`}
                     className="text-sm font-semibold text-white hover:text-indigo-300"
                   >
                     {l.boot_name}
@@ -99,8 +130,8 @@ export default function ProfilePage() {
                     EU {l.eu_size} • {l.condition_txt}
                     {l.location ? ` • ${l.location}` : ""}
                   </p>
-                  {l.note && (
-                    <p className="mt-1 text-xs text-gray-500">{l.note}</p>
+                  {l.description && (
+                    <p className="mt-1 line-clamp-2 text-xs text-gray-500">{l.description}</p>
                   )}
                 </div>
 
@@ -114,12 +145,22 @@ export default function ProfilePage() {
                 </div>
               </div>
 
-              <button
-                onClick={() => handleDelete(l.id)}
-                className="mt-3 text-[11px] font-semibold text-rose-300 transition hover:text-rose-200"
-              >
-                Hirdetés törlése
-              </button>
+              <div className="mt-3 flex flex-wrap gap-4">
+                {l.status === "approved" && (
+                  <button
+                    onClick={() => handleSold(l.id)}
+                    className="text-[11px] font-semibold text-emerald-300 transition hover:text-emerald-200"
+                  >
+                    Eladtam
+                  </button>
+                )}
+                <button
+                  onClick={() => handleDelete(l.id)}
+                  className="text-[11px] font-semibold text-rose-300 transition hover:text-rose-200"
+                >
+                  Hirdetés törlése
+                </button>
+              </div>
             </div>
           );
         })}

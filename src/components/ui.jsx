@@ -74,7 +74,7 @@ export function TabBar({ tabs, value, onChange, idPrefix = "tab" }) {
             role="tab"
             aria-selected={active}
             onClick={() => onChange(key)}
-            className={`relative rounded-lg px-4 py-2 text-[15px] font-medium transition-colors ${
+            className={`relative whitespace-nowrap rounded-lg px-4 py-2 text-[15px] font-medium transition-colors ${
               active ? "text-white" : "text-gray-400 hover:text-gray-200"
             }`}
           >
@@ -256,6 +256,38 @@ export function StaggerItem({ children, className = "" }) {
     >
       {children}
     </motion.div>
+  );
+}
+
+// ------------------------------------------------------------
+// Webshopkép forrásmegjelöléssel
+//
+// A kép a webshop szerveréről töltődik (nem tároljuk), hivatkozó
+// fejléc nélkül. Ha nem tölthető be, a doboz eltűnik.
+// ------------------------------------------------------------
+export function ShopImage({ image, alt, size = "card" }) {
+  const [failed, setFailed] = React.useState(false);
+  if (!image?.url || failed) return null;
+  const box = size === "large" ? "aspect-[4/3] w-full" : "aspect-[16/10] w-full";
+  return (
+    <figure className="m-0">
+      <div className={`${box} overflow-hidden rounded-xl bg-white`}>
+        <img
+          src={image.url}
+          alt={alt}
+          loading="lazy"
+          decoding="async"
+          referrerPolicy="no-referrer"
+          onError={() => setFailed(true)}
+          className="h-full w-full object-contain p-3"
+        />
+      </div>
+      {image.source && (
+        <figcaption className="text-meta mt-1.5 text-gray-500">
+          Kép: {image.source}
+        </figcaption>
+      )}
+    </figure>
   );
 }
 

@@ -12,6 +12,7 @@ import { useAuth } from "../lib/auth";
 const LINKS = [
   { to: "/", label: "Főoldal" },
   { to: "/webshop", label: "Webshop" },
+  { to: "/hasznalt", label: "Használt" },
   { to: "/rolunk", label: "Rólunk" },
 ];
 
@@ -25,8 +26,10 @@ export default function Navbar() {
 
   useEffect(() => setOpen(false), [location.pathname]);
 
+  // Enterre a webshop találati listájára visz (/webshop?q=…); legalább 2 karakter kell
   const handleSearch = (e) => {
-    if (e.key !== "Enter" || !query.trim()) return;
+    if (e.key !== "Enter" || query.trim().length < 2) return;
+    setOpen(false);
     navigate(`/webshop?q=${encodeURIComponent(query.trim())}`);
   };
 
@@ -48,6 +51,7 @@ export default function Navbar() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={handleSearch}
+            maxLength={60}
             placeholder="Keresés a modellek között"
             aria-label="Keresés a modellek között"
             className="w-full max-w-md rounded-xl border border-white/12 bg-white/[0.04] px-4 py-2.5 text-gray-100 placeholder-gray-500 transition-all duration-200 focus:border-indigo-400 focus:bg-white/[0.07]"
@@ -109,6 +113,7 @@ export default function Navbar() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={handleSearch}
+            maxLength={60}
             placeholder="Keresés a modellek között"
             aria-label="Keresés a modellek között"
             className="mt-4 w-full rounded-xl border border-white/12 bg-white/[0.04] px-4 py-2.5 text-gray-100 placeholder-gray-500 focus:border-indigo-400"

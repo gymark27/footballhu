@@ -73,7 +73,9 @@ export default function Hero() {
 
           <h1 className="text-2xl font-extrabold leading-tight text-white sm:text-3xl lg:text-5xl">
             A focicipők világa,
-            <span className="block bg-gradient-to-r from-indigo-400 via-sky-400 to-fuchsia-400 bg-clip-text text-transparent">
+            {/* pb: a bg-clip-text csak a sor dobozáig festi a színátmenetet; a kis alsó
+                térköz nélkül a „g” és „y” szára levágódna (szoros sormagasság mellett) */}
+            <span className="block bg-gradient-to-r from-indigo-400 via-sky-400 to-fuchsia-400 bg-clip-text pb-[0.15em] text-transparent">
               egy helyen.
             </span>
           </h1>
@@ -89,6 +91,12 @@ export default function Hero() {
             <Link to="/webshop">
               <button className="rounded-full bg-indigo-500 px-5 py-2 text-xs md:text-sm font-semibold text-white shadow-lg shadow-indigo-500/40 transition hover:-translate-y-0.5 hover:bg-indigo-400">
                 Irány a Webshop
+              </button>
+            </Link>
+
+            <Link to="/hasznalt">
+              <button className="rounded-full border border-fuchsia-300/40 bg-fuchsia-500/10 px-5 py-2 text-xs md:text-sm font-semibold text-fuchsia-100 backdrop-blur transition hover:-translate-y-0.5 hover:border-fuchsia-300 hover:bg-fuchsia-500/20">
+                Használt cipők – vegyél vagy adj el
               </button>
             </Link>
 

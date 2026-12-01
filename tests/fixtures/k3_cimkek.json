@@ -1,0 +1,905 @@
+[
+ {
+  "partner": "bootstore",
+  "external_id": "BS-002-43",
+  "title": "Nike Zoom Mercurial Vapor 16 Elite FG – Black/Gold",
+  "expected": 2,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-002-40",
+  "title": "Nike Zoom Mercurial Vapor 16 Elite FG – Black/Gold",
+  "expected": 2,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-002-41",
+  "title": "Nike Zoom Mercurial Vapor 16 Elite FG – Black/Gold",
+  "expected": 2,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-001-42.5",
+  "title": "Nike Phantom GX II Elite FG – Pink/Silver",
+  "expected": 1,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-001-43",
+  "title": "Nike Phantom GX II Elite FG – Pink/Silver",
+  "expected": 1,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-001-44",
+  "title": "Nike Phantom GX II Elite FG – Pink/Silver",
+  "expected": 1,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-003-40",
+  "title": "Nike Tiempo Legend 10 Elite FG – Pink/Silver",
+  "expected": 3,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-003-43",
+  "title": "Nike Tiempo Legend 10 Elite FG – Pink/Silver",
+  "expected": 3,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-003-44",
+  "title": "Nike Tiempo Legend 10 Elite FG – Pink/Silver",
+  "expected": 3,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-004-40",
+  "title": "Nike Phantom GX II Pro AG – Black/Gold",
+  "expected": 4,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-004-42.5",
+  "title": "Nike Phantom GX II Pro AG – Black/Gold",
+  "expected": 4,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-004-44",
+  "title": "Nike Phantom GX II Pro AG – Black/Gold",
+  "expected": 4,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-005-42",
+  "title": "adidas Predator Elite FG – Green/White",
+  "expected": 5,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-005-41",
+  "title": "adidas Predator Elite FG – Green/White",
+  "expected": 5,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-005-42.5",
+  "title": "adidas Predator Elite FG – Green/White",
+  "expected": 5,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-006-42",
+  "title": "adidas Predator Pro FG – Red/Black",
+  "expected": 6,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-006-42.5",
+  "title": "adidas Predator Pro FG – Red/Black",
+  "expected": 6,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-006-40",
+  "title": "adidas Predator Pro FG – Red/Black",
+  "expected": 6,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-007-43",
+  "title": "adidas X Crazyfast Elite FG – Green/White",
+  "expected": 7,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-007-44",
+  "title": "adidas X Crazyfast Elite FG – Green/White",
+  "expected": 7,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-007-42",
+  "title": "adidas X Crazyfast Elite FG – Green/White",
+  "expected": 7,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-008-44",
+  "title": "adidas Copa Pure 2 Elite FG – Red/Black",
+  "expected": 8,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-008-43",
+  "title": "adidas Copa Pure 2 Elite FG – Red/Black",
+  "expected": 8,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-008-42",
+  "title": "adidas Copa Pure 2 Elite FG – Red/Black",
+  "expected": 8,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-009-42",
+  "title": "PUMA Ultra 5 Ultimate FG/AG – Black/Gold",
+  "expected": 9,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-009-44",
+  "title": "PUMA Ultra 5 Ultimate FG/AG – Black/Gold",
+  "expected": 9,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-009-42.5",
+  "title": "PUMA Ultra 5 Ultimate FG/AG – Black/Gold",
+  "expected": 9,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-010-43",
+  "title": "PUMA Ultra 5 Pro FG/AG – Volt/Black",
+  "expected": 10,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-010-44",
+  "title": "PUMA Ultra 5 Pro FG/AG – Volt/Black",
+  "expected": 10,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-010-42.5",
+  "title": "PUMA Ultra 5 Pro FG/AG – Volt/Black",
+  "expected": 10,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-011-43",
+  "title": "PUMA Future 7 Ultimate FG/AG – Black/Gold",
+  "expected": 11,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-011-42.5",
+  "title": "PUMA Future 7 Ultimate FG/AG – Black/Gold",
+  "expected": 11,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-011-44",
+  "title": "PUMA Future 7 Ultimate FG/AG – Black/Gold",
+  "expected": 11,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-012-42.5",
+  "title": "PUMA King Ultimate FG/AG – Pink/Silver",
+  "expected": 12,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-012-43",
+  "title": "PUMA King Ultimate FG/AG – Pink/Silver",
+  "expected": 12,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-012-44",
+  "title": "PUMA King Ultimate FG/AG – Pink/Silver",
+  "expected": 12,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-013-39",
+  "title": "Nike Mercurial Vapor 16 Academy FG/MG – Pink/Silver",
+  "expected": 13,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-013-43",
+  "title": "Nike Mercurial Vapor 16 Academy FG/MG – Pink/Silver",
+  "expected": 13,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-013-40",
+  "title": "Nike Mercurial Vapor 16 Academy FG/MG – Pink/Silver",
+  "expected": 13,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-014-44",
+  "title": "Nike Mercurial Vapor 16 Club TF – White/Blue",
+  "expected": 14,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-014-43",
+  "title": "Nike Mercurial Vapor 16 Club TF – White/Blue",
+  "expected": 14,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-014-39",
+  "title": "Nike Mercurial Vapor 16 Club TF – White/Blue",
+  "expected": 14,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-018-42.5",
+  "title": "Nike Zoom Mercurial Vapor 16 Pro AG – Green/White",
+  "expected": 18,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-018-41",
+  "title": "Nike Zoom Mercurial Vapor 16 Pro AG – Green/White",
+  "expected": 18,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-018-44",
+  "title": "Nike Zoom Mercurial Vapor 16 Pro AG – Green/White",
+  "expected": 18,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-021-39",
+  "title": "adidas X Crazyfast League FG – White/Blue",
+  "expected": 21,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-021-44",
+  "title": "adidas X Crazyfast League FG – White/Blue",
+  "expected": 21,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-021-42",
+  "title": "adidas X Crazyfast League FG – White/Blue",
+  "expected": 21,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-025-43",
+  "title": "PUMA Ultra 5 Match MG – Green/White",
+  "expected": 25,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-025-41",
+  "title": "PUMA Ultra 5 Match MG – Green/White",
+  "expected": 25,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-025-45",
+  "title": "PUMA Ultra 5 Match MG – Green/White",
+  "expected": 25,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-027-42",
+  "title": "PUMA Future 7 Pro FG/AG – Volt/Black",
+  "expected": 27,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-027-43",
+  "title": "PUMA Future 7 Pro FG/AG – Volt/Black",
+  "expected": 27,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-027-42.5",
+  "title": "PUMA Future 7 Pro FG/AG – Volt/Black",
+  "expected": 27,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-H01",
+  "title": "Nike Mercurial Superfly 10 Elite FG – Black/Gold",
+  "expected": null,
+  "kind": "none"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-H02",
+  "title": "Nike Mercurial Vapor 16 Elite SG-Pro AC",
+  "expected": null,
+  "kind": "none"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-H03",
+  "title": "adidas F50 Elite FG",
+  "expected": null,
+  "kind": "none"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-H04",
+  "title": "Nike Mercurial Vapor 16 Academy FG/MG Jr. gyerek focicipő",
+  "expected": null,
+  "kind": "skip"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-H05",
+  "title": "Nike Strike Crew zokni",
+  "expected": null,
+  "kind": "skip"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-H06",
+  "title": "Mercurial Vapor 16 Club TF",
+  "expected": 14,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-H07",
+  "title": "Nike Mercurual Vapor 16 Elite FG",
+  "expected": 2,
+  "kind": "match"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-H08",
+  "title": "Nike Phantom Luna II Elite FG",
+  "expected": null,
+  "kind": "none"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-H09",
+  "title": "PUMA ULTRA 5 MATCH FG/AG",
+  "expected": null,
+  "kind": "none"
+ },
+ {
+  "partner": "bootstore",
+  "external_id": "BS-H10",
+  "title": "Nike Mercurial Vapor 16 Pro AG-Pro",
+  "expected": 18,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS00141",
+  "title": "NIKE PHANTOM GX II ELITE FG stoplis focicipő",
+  "expected": 1,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS00145",
+  "title": "NIKE PHANTOM GX II ELITE FG stoplis focicipő",
+  "expected": 1,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS00244",
+  "title": "NIKE MERCURIAL VAPOR 16 ELITE FG stoplis focicipő",
+  "expected": 2,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS00243",
+  "title": "NIKE MERCURIAL VAPOR 16 ELITE FG stoplis focicipő",
+  "expected": 2,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS00542",
+  "title": "ADIDAS PREDATOR ELITE FG stoplis focicipő",
+  "expected": 5,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS00541",
+  "title": "ADIDAS PREDATOR ELITE FG stoplis focicipő",
+  "expected": 5,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS00642",
+  "title": "ADIDAS PREDATOR PRO FG stoplis focicipő",
+  "expected": 6,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS00645",
+  "title": "ADIDAS PREDATOR PRO FG stoplis focicipő",
+  "expected": 6,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS00942",
+  "title": "PUMA ULTRA 5 ULTIMATE FG/AG stoplis focicipő",
+  "expected": 9,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS00945",
+  "title": "PUMA ULTRA 5 ULTIMATE FG/AG stoplis focicipő",
+  "expected": 9,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS01239",
+  "title": "PUMA KING ULTIMATE FG/AG stoplis focicipő",
+  "expected": 12,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS01241",
+  "title": "PUMA KING ULTIMATE FG/AG stoplis focicipő",
+  "expected": 12,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS01545",
+  "title": "NIKE PHANTOM GX II ACADEMY TF kispályás cipő",
+  "expected": 15,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS01539",
+  "title": "NIKE PHANTOM GX II ACADEMY TF kispályás cipő",
+  "expected": 15,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS01645",
+  "title": "NIKE TIEMPO LEGEND 10 ACADEMY AG műfüves focicipő",
+  "expected": 16,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS01643",
+  "title": "NIKE TIEMPO LEGEND 10 ACADEMY AG műfüves focicipő",
+  "expected": 16,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS01740",
+  "title": "NIKE TIEMPO LEGEND 10 CLUB IC teremcipő",
+  "expected": 17,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS01742",
+  "title": "NIKE TIEMPO LEGEND 10 CLUB IC teremcipő",
+  "expected": 17,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS01939",
+  "title": "ADIDAS PREDATOR LEAGUE MG focicipő",
+  "expected": 19,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS01944",
+  "title": "ADIDAS PREDATOR LEAGUE MG focicipő",
+  "expected": 19,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02041",
+  "title": "ADIDAS PREDATOR CLUB TF kispályás cipő",
+  "expected": 20,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02039",
+  "title": "ADIDAS PREDATOR CLUB TF kispályás cipő",
+  "expected": 20,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02242",
+  "title": "ADIDAS PREDATOR ELITE SG fémstoplis focicipő",
+  "expected": 22,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02240",
+  "title": "ADIDAS PREDATOR ELITE SG fémstoplis focicipő",
+  "expected": 22,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02339",
+  "title": "ADIDAS COPA PURE 2 LEAGUE TF kispályás cipő",
+  "expected": 23,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02345",
+  "title": "ADIDAS COPA PURE 2 LEAGUE TF kispályás cipő",
+  "expected": 23,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02445",
+  "title": "ADIDAS COPA PURE 2 LEAGUE IN teremcipő",
+  "expected": 24,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02439",
+  "title": "ADIDAS COPA PURE 2 LEAGUE IN teremcipő",
+  "expected": 24,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02640",
+  "title": "PUMA ULTRA 5 PLAY TT kispályás cipő",
+  "expected": 26,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02639",
+  "title": "PUMA ULTRA 5 PLAY TT kispályás cipő",
+  "expected": 26,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02843",
+  "title": "PUMA FUTURE 7 MATCH TT kispályás cipő",
+  "expected": 28,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02841",
+  "title": "PUMA FUTURE 7 MATCH TT kispályás cipő",
+  "expected": 28,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02941",
+  "title": "PUMA KING MATCH IT teremcipő",
+  "expected": 29,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS02940",
+  "title": "PUMA KING MATCH IT teremcipő",
+  "expected": 29,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS03043",
+  "title": "PUMA KING PRO FG/AG stoplis focicipő",
+  "expected": 30,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PS03045",
+  "title": "PUMA KING PRO FG/AG stoplis focicipő",
+  "expected": 30,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PSH01",
+  "title": "NIKE VAPOR 16 ELT FG",
+  "expected": 2,
+  "kind": "match"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PSH02",
+  "title": "PUMA KING MATCH TT kispályás cipő",
+  "expected": null,
+  "kind": "none"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PSH03",
+  "title": "ADIDAS TIRO LEAGUE LABDA",
+  "expected": null,
+  "kind": "skip"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PSH04",
+  "title": "NIKE ACADEMY SÍPCSONTVÉDŐ",
+  "expected": null,
+  "kind": "skip"
+ },
+ {
+  "partner": "partnersport",
+  "external_id": "PSH05",
+  "title": "NIKE PHANTOM 6 ELITE FG stoplis focicipő",
+  "expected": 1,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-2",
+  "title": "Nike Mercurial Vapor 16 Elite FG focicipő (sárga-fekete)",
+  "expected": 2,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-3",
+  "title": "Nike Tiempo Legend 10 Elite FG focicipő (fehér-kék)",
+  "expected": 3,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-4",
+  "title": "Nike Phantom GX II Pro AG focicipő (sárga-fekete)",
+  "expected": 4,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-13",
+  "title": "Nike Mercurial Vapor 16 Academy FG/MG focicipő (rózsaszín-ezüst)",
+  "expected": 13,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-14",
+  "title": "Nike Mercurial Vapor 16 Club TF focicipő (rózsaszín-ezüst)",
+  "expected": 14,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-15",
+  "title": "Nike Phantom GX II Academy TF focicipő (sárga-fekete)",
+  "expected": 15,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-16",
+  "title": "Nike Tiempo Legend 10 Academy AG focicipő (fehér-kék)",
+  "expected": 16,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-18",
+  "title": "Nike Mercurial Vapor 16 Pro AG focicipő (rózsaszín-ezüst)",
+  "expected": 18,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-19",
+  "title": "adidas Predator Accuracy.3 MG",
+  "expected": 19,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-21",
+  "title": "adidas X Crazyfast.3 FG",
+  "expected": 21,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-23",
+  "title": "adidas Copa Pure 2 League TF focicipő (fehér-kék)",
+  "expected": 23,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-25",
+  "title": "Puma Ultra 5 Match MG focicipő (fekete-arany)",
+  "expected": 25,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-26",
+  "title": "Puma Ultra 5 Play TT focicipő (fekete-arany)",
+  "expected": 26,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-27",
+  "title": "Puma Future 7 Pro FG/AG focicipő (piros-fekete)",
+  "expected": 27,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-28",
+  "title": "Puma Future 7 Match TT focicipő (fekete-arany)",
+  "expected": 28,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-30",
+  "title": "Puma King Pro FG/AG focicipő (sárga-fekete)",
+  "expected": 30,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-H01",
+  "title": "adidas Predator Accuracy.1 FG",
+  "expected": 5,
+  "kind": "match"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-H02",
+  "title": "Nike Tiempo Legend 10 Academy TF",
+  "expected": null,
+  "kind": "none"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-H03",
+  "title": "Puma Future 7 Play TT gyerek focicipő",
+  "expected": null,
+  "kind": "skip"
+ },
+ {
+  "partner": "csukashop",
+  "external_id": "CS-H04",
+  "title": "Csukafűző, 120 cm",
+  "expected": null,
+  "kind": "skip"
+ },
+ {
+  "partner": "speedboots",
+  "external_id": "SB-PH-PRO-AG-41",
+  "title": "Nike Phantom GX II Pro AG – 41",
+  "expected": 4,
+  "kind": "match"
+ },
+ {
+  "partner": "speedboots",
+  "external_id": "SB-PH-PRO-AG-42",
+  "title": "Nike Phantom GX II Pro AG – 42",
+  "expected": 4,
+  "kind": "match"
+ },
+ {
+  "partner": "speedboots",
+  "external_id": "SB-PH-PRO-AG-43",
+  "title": "Nike Phantom GX II Pro AG – 43",
+  "expected": 4,
+  "kind": "match"
+ },
+ {
+  "partner": "speedboots",
+  "external_id": "SB-PH-PRO-AG-45",
+  "title": "Nike Phantom GX II Pro AG – 45",
+  "expected": 4,
+  "kind": "match"
+ }
+]

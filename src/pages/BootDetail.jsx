@@ -6,8 +6,7 @@
 import React, { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 
-import { api, useApi } from "../lib/api";
-import { useAuth } from "../lib/auth";
+import { api, listingImageUrl, useApi } from "../lib/api";
 import { SURFACE_LABELS } from "../data/brandConfig";
 import {
   Panel,
@@ -15,11 +14,10 @@ import {
   Badge,
   Chip,
   Button,
-  Input,
-  Select,
   ErrorState,
   StaggerList,
   StaggerItem,
+  ShopImage,
 } from "../components/ui";
 
 const WIDTH_LABELS = {
@@ -58,24 +56,34 @@ export default function BootDetail() {
         {boot.brand_name} modellek
       </Link>
 
-      <header className="mb-12 mt-3">
-        <p className="text-gray-500">{boot.line_name}</p>
-        <h1 className="mt-1 text-white">{boot.name}</h1>
-        {boot.tagline && (
-          <p className="prose-narrow mt-4 text-lg text-gray-400">{boot.tagline}</p>
-        )}
+      <header className="mb-12 mt-3 grid items-start gap-7 lg:grid-cols-5">
+        <div className={boot.shop_image ? "lg:col-span-3" : "lg:col-span-5"}>
+          <p className="text-gray-500">{boot.line_name}</p>
+          <h1 className="mt-1 text-white">{boot.name}</h1>
+          {boot.tagline && (
+            <p className="prose-narrow mt-4 text-lg text-gray-400">{boot.tagline}</p>
+          )}
 
-        <div className="mt-5 flex flex-wrap gap-2">
-          <Chip>{SURFACE_LABELS[boot.surface] || boot.surface}</Chip>
-          <Chip>{boot.tier}</Chip>
-          {boot.weight_grams && <Chip>{boot.weight_grams} g</Chip>}
-          {boot.width_fit && <Chip>{WIDTH_LABELS[boot.width_fit]}</Chip>}
+          <div className="mt-5 flex flex-wrap gap-2">
+            <Chip>{SURFACE_LABELS[boot.surface] || boot.surface}</Chip>
+            <Chip>{boot.tier}</Chip>
+            {boot.weight_grams && <Chip>{boot.weight_grams} g</Chip>}
+            {boot.width_fit && <Chip>{WIDTH_LABELS[boot.width_fit]}</Chip>}
+          </div>
         </div>
+
+        {boot.shop_image && (
+          <div className="lg:col-span-2">
+            <ShopImage image={boot.shop_image} alt={`${boot.brand_name} ${boot.name}`} size="large" />
+          </div>
+        )}
       </header>
 
       <div className="grid gap-7 lg:grid-cols-5">
         {/* ---------- Bal oszlop ---------- */}
         <div className="space-y-7 lg:col-span-3">
+          {boot.variants?.length > 0 && <VariantsPanel boot={boot} />}
+
           <Panel title="Specifikációk">
             <dl className="grid gap-x-8 gap-y-5 sm:grid-cols-2">
               <Spec label="Felsőrész" value={boot.upper} />
@@ -100,23 +108,25 @@ export default function BootDetail() {
             </Panel>
           )}
 
-          <Panel title="Elérhető méretek">
-            <div className="flex flex-wrap gap-2">
-              {boot.sizes.map((s) => (
-                <Chip key={s}>EU {s}</Chip>
-              ))}
-            </div>
-          </Panel>
+          {boot.sizes.length > 0 && (
+            <Panel title="Elérhető méretek">
+              <div className="flex flex-wrap gap-2">
+                {boot.sizes.map((s) => (
+                  <Chip key={s}>EU {s}</Chip>
+                ))}
+              </div>
+            </Panel>
+          )}
 
           <UsedListings boot={boot} />
         </div>
 
         {/* ---------- Jobb oszlop: árak ---------- */}
         <div className="lg:col-span-2">
-          <Panel title="Partnerárak" sticky>
+          <Panel title="Webshopárak" sticky>
             {boot.offers.length === 0 ? (
               <p className="text-gray-500">
-                Ehhez a modellhez jelenleg nincs partnerajánlat.
+                Ehhez a modellhez jelenleg nincs webshopajánlat.
               </p>
             ) : (
               <>
@@ -131,8 +141,13 @@ export default function BootDetail() {
                         }`}
                       >
                         <div className="flex items-end justify-between gap-3">
-                          <span className="pb-1 text-gray-300">
+                          <span className="min-w-0 pb-1 text-gray-300">
                             {offer.partner_name}
+                            {offer.variant_label && (
+                              <span className="text-meta block truncate text-gray-500" title={offer.variant_label}>
+                                {offer.variant_label}
+                              </span>
+                            )}
                           </span>
                           <Price
                             value={offer.price_formatted}
@@ -150,14 +165,35 @@ export default function BootDetail() {
                             </span>
                           )}
                         </div>
+
+                        {(offer.sizes || offer.product_url) && (
+                          <div className="mt-2 flex flex-wrap items-baseline justify-between gap-2">
+                            {offer.sizes ? (
+                              <span className="text-meta text-gray-400">
+                                Méretek: {offer.sizes.split(",").join(", ")}
+                              </span>
+                            ) : <span />}
+                            {offer.product_url && (
+                              <a
+                                href={`/api/go/${offer.id}?src=termekoldal`}
+                                target="_blank"
+                                rel="noopener nofollow sponsored"
+                                className="text-meta font-medium text-indigo-300 hover:text-indigo-200"
+                              >
+                                Megnézem a webshopban ↗
+                              </a>
+                            )}
+                          </div>
+                        )}
                       </div>
                     </StaggerItem>
                   ))}
                 </StaggerList>
 
                 <p className="text-meta mt-5 leading-relaxed text-gray-500">
-                  A vásárlás a partner oldalán történik. Az árak tájékoztató
-                  jellegűek, a legutóbbi frissítés időpontjában érvényesek.
+                  A vásárlás a webshop oldalán történik. Az árak tájékoztató
+                  jellegűek, a legutóbbi frissítés időpontjában érvényesek; a
+                  pontos árat és készletet a webshopban ellenőrizd.
                 </p>
               </>
             )}
@@ -169,148 +205,47 @@ export default function BootDetail() {
 }
 
 // ------------------------------------------------------------
-// Használt hirdetések
+// Használt hirdetések – a feladás külön oldalon történik
 // ------------------------------------------------------------
 function UsedListings({ boot }) {
-  const { user } = useAuth();
-
-  const empty = {
-    eu_size: "",
-    condition_txt: "",
-    price_huf: "",
-    location: "",
-    note: "",
-  };
-
-  const [form, setForm] = useState(empty);
-  const [state, setState] = useState({ busy: false, error: null, sent: false });
-
-  const update = (field) => (e) =>
-    setForm((prev) => ({ ...prev, [field]: e.target.value }));
-
-  const handleSubmit = async () => {
-    setState({ busy: true, error: null, sent: false });
-
-    try {
-      const res = await fetch("/api/listings", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        credentials: "include",
-        body: JSON.stringify({ boot_id: boot.id, ...form }),
-      });
-
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "A hirdetést nem sikerült beküldeni.");
-
-      setForm(empty);
-      setState({ busy: false, error: null, sent: true });
-    } catch (err) {
-      setState({ busy: false, error: err.message, sent: false });
-    }
-  };
-
   return (
     <Panel title="Használt hirdetések">
       {boot.listings.length > 0 ? (
-        <ul className="mb-7 space-y-3">
+        <ul className="mb-6 space-y-3">
           {boot.listings.map((l) => (
-            <li key={l.id} className="surface-quiet px-4 py-4">
-              <div className="flex items-end justify-between gap-3">
-                <span className="pb-1 text-gray-200">
-                  EU {l.eu_size} · {l.condition_txt}
-                </span>
-                <Price value={l.price_formatted} size="sub" />
-              </div>
-              {l.note && <p className="text-meta mt-2 text-gray-500">{l.note}</p>}
-              <p className="text-meta mt-1 text-gray-600">
-                {l.seller}
-                {l.location ? ` · ${l.location}` : ""}
-              </p>
+            <li key={l.id}>
+              <Link to={`/hasznalt/${l.id}`} className="surface-quiet flex gap-4 px-4 py-4 transition-colors hover:bg-white/[0.06]">
+                <div className="h-16 w-16 shrink-0 overflow-hidden rounded-lg bg-white/5">
+                  {l.image_id && <img src={listingImageUrl(l.image_id)} alt="" loading="lazy" className="h-full w-full object-cover" />}
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="flex items-end justify-between gap-3">
+                    <span className="pb-1 text-gray-200">EU {l.eu_size} · {l.condition_txt}</span>
+                    <Price value={l.price_formatted} size="sub" />
+                  </div>
+                  {l.note && <p className="text-meta mt-1 line-clamp-2 text-gray-500">{l.note}</p>}
+                  <p className="text-meta mt-1 text-gray-600">
+                    {l.seller}
+                    {l.location ? ` · ${l.location}` : ""}
+                  </p>
+                </div>
+              </Link>
             </li>
           ))}
         </ul>
       ) : (
-        <p className="mb-7 text-gray-500">
+        <p className="mb-6 text-gray-500">
           Ehhez a modellhez még nincs használt hirdetés. Legyél te az első.
         </p>
       )}
 
-      <div className="surface-quiet p-5">
-        <h4 className="mb-4 text-white">Hirdetés feladása</h4>
-
-        {!user ? (
-          <p className="text-gray-400">
-            A hirdetésfeladáshoz{" "}
-            <Link to="/belepes" className="text-indigo-300 hover:text-indigo-200">
-              be kell jelentkezned
-            </Link>
-            .
-          </p>
-        ) : state.sent ? (
-          <div>
-            <p className="text-emerald-300">
-              Beküldve. A hirdetés moderálás után jelenik meg.
-            </p>
-            <Button
-              variant="ghost"
-              className="mt-3 px-0 py-0"
-              onClick={() => setState((s) => ({ ...s, sent: false }))}
-            >
-              Új hirdetés feladása
-            </Button>
-          </div>
-        ) : (
-          <div className="space-y-4">
-            <div className="grid gap-4 sm:grid-cols-3">
-              <Select
-                label="Méret"
-                value={form.eu_size}
-                onChange={update("eu_size")}
-                options={boot.sizes}
-                placeholder="Válassz"
-              />
-              <Select
-                label="Állapot"
-                value={form.condition_txt}
-                onChange={update("condition_txt")}
-                options={["Új", "Alig használt", "Használt", "Sokat használt"]}
-                placeholder="Válassz"
-              />
-              <Input
-                label="Ár"
-                type="number"
-                inputMode="numeric"
-                placeholder="Ft"
-                value={form.price_huf}
-                onChange={update("price_huf")}
-              />
-            </div>
-
-            <Input
-              label="Település"
-              placeholder="Nem kötelező"
-              value={form.location}
-              onChange={update("location")}
-            />
-
-            <Input
-              label="Megjegyzés"
-              placeholder="Nem kötelező"
-              value={form.note}
-              onChange={update("note")}
-            />
-
-            {state.error && (
-              <p role="alert" className="text-rose-300">
-                {state.error}
-              </p>
-            )}
-
-            <Button onClick={handleSubmit} disabled={state.busy}>
-              {state.busy ? "Küldés" : "Hirdetés beküldése"}
-            </Button>
-          </div>
-        )}
+      <div className="flex flex-wrap gap-2">
+        <Link to={`/hasznalt/uj?modell=${boot.slug}`}>
+          <Button>Hirdetést adok fel erre a modellre</Button>
+        </Link>
+        <Link to="/hasznalt">
+          <Button variant="ghost">Összes használt cipő →</Button>
+        </Link>
       </div>
     </Panel>
   );
@@ -319,6 +254,68 @@ function UsedListings({ boot }) {
 // ------------------------------------------------------------
 function Wrapper({ children }) {
   return <div className="mx-auto max-w-6xl px-4 pb-28 pt-12">{children}</div>;
+}
+
+// ------------------------------------------------------------
+// Színváltozatok: minden szín saját képpel, és webshoponként a
+// saját termékoldalára mutató ajánlattal. Az azonos gyártói
+// cikkszámú termékek (több webshopból) egy kártyára kerülnek.
+// ------------------------------------------------------------
+const VARIANTS_SHOWN = 6;
+
+function VariantsPanel({ boot }) {
+  const [all, setAll] = useState(false);
+  const list = all ? boot.variants : boot.variants.slice(0, VARIANTS_SHOWN);
+  return (
+    <Panel title={`Színváltozatok (${boot.variants.length})`}>
+      <ul className="grid gap-4 sm:grid-cols-2">
+        {list.map((v) => (
+          <li key={v.key} className="rounded-2xl bg-black/40 p-4">
+            {v.image && <ShopImage image={v.image} alt={`${boot.name} – ${v.label || "színváltozat"}`} />}
+            <p className="mt-3 text-white">{v.label || "Színváltozat"}</p>
+            <p className="text-meta mt-0.5 text-gray-500">
+              {v.code ? `Cikkszám: ${v.code}` : "Cikkszám nélkül"}
+              {v.min_price_formatted ? ` · ${v.min_price_formatted}-tól` : ""}
+            </p>
+            <ul className="mt-3 space-y-2">
+              {v.offers.map((o) => (
+                <li key={o.item_id} className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                  <span className="min-w-0 text-gray-300">
+                    {o.partner_name}
+                    {o.is_sale && <span className="ml-2"><Badge tone="rose">Akciós</Badge></span>}
+                    {!o.in_stock && <span className="text-meta ml-2 text-gray-500">nincs készleten</span>}
+                    {o.sizes.length > 0 && (
+                      <span className="text-meta block text-gray-500">EU {o.sizes.join(", ")}</span>
+                    )}
+                  </span>
+                  <span className="flex items-baseline gap-3">
+                    <span className="price text-white">{o.price_formatted}</span>
+                    {o.has_link && (
+                      <a
+                        href={`/api/go/i/${o.item_id}?src=szinvaltozat`}
+                        target="_blank"
+                        rel="noopener nofollow sponsored"
+                        className="text-meta font-medium text-indigo-300 hover:text-indigo-200"
+                      >
+                        Megnézem ↗
+                      </a>
+                    )}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ul>
+      {boot.variants.length > VARIANTS_SHOWN && (
+        <div className="mt-4">
+          <Button variant="secondary" onClick={() => setAll(!all)}>
+            {all ? "Kevesebb" : `Mind a ${boot.variants.length} színváltozat`}
+          </Button>
+        </div>
+      )}
+    </Panel>
+  );
 }
 
 function Spec({ label, value }) {
